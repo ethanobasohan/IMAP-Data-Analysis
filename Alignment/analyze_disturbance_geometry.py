@@ -1,0 +1,46 @@
+from pathlib import Path
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+folder = Path(__file__).resolve().parent
+df = pd.read_csv(folder / "february_alignment.csv")
+df["Time_UTC"] = pd.to_datetime(df["Time_UTC"], utc=True)
+df = df.set_index("Time_UTC").sort_index()
+start = pd.Timestamp("2026-02-03 17:00:00", tz="UTC")
+end = pd.Timestamp("2026-02-03 21:00:00", tz="UTC")
+subset = df.loc[start:end].copy()
+columns = ["Delta_X", "Delta_Y", "Delta_Z", "Transverse_Separation", "Total_Separation", "Alignment_Angle", "XZ_Separation"]
+print("SPACECRAFT GEOMETRY DURING MAGNETIC DISTURBANCE")
+print(subset[columns].round(2).to_string())
+print("MEAN GEOMETRY")
+print(subset[columns].mean().round(2))
+imap_event = pd.Timestamp("2026-02-03 18:15:00", tz="UTC")
+wind_event = imap_event + pd.Timedelta(seconds=2184)
+times = df.index.union(pd.DatetimeIndex([imap_event, wind_event]))
+interpolated = df.reindex(times).interpolate(method="time", limit_area="inside")
+print("SIMULTANEOUS GEOMETRY AT IMAP EVENT")
+print(interpolated.loc[imap_event, ["Delta_X", "Delta_Y", "Delta_Z"]].round(2))
+imap_position = interpolated.loc[imap_event, ["IMAP_X", "IMAP_Y", "IMAP_Z"]].to_numpy(dtype=float)
+wind_position = interpolated.loc[wind_event, ["Wind_X", "Wind_Y", "Wind_Z"]].to_numpy(dtype=float)
+delta = wind_position - imap_position
+print("IMAP EVENT TIME:", imap_event)
+print("ESTIMATED WIND EVENT TIME:", wind_event)
+print("CROSS-TIME X DISPLACEMENT:", round(delta[0], 2), "km")
+print("CROSS-TIME Y DISPLACEMENT:", round(delta[1], 2), "km")
+print("CROSS-TIME Z DISPLACEMENT:", round(delta[2], 2), "km")
+print("CROSS-TIME TOTAL DISPLACEMENT:", round(np.linalg.norm(delta), 2), "km")
+subset.to_csv(folder / "february_disturbance_geometry.csv")
+for axis in ["X", "Y", "Z"]:
+    plt.figure(figsize=(12, 6))
+    plt.scatter(subset.index, subset[f"Delta_{axis}"], color="royalblue", s=25)
+    plt.axvline(imap_event, color="blue", linestyle="--", label="Approximate IMAP event")
+    plt.axvline(wind_event, color="darkorange", linestyle="--", label="Estimated Wind event")
+    plt.xlabel("Time (UTC)")
+    plt.ylabel(f"{axis}-Axis Separation (km)")
+    plt.title(f"IMAP and Wind {axis}-Axis Separation During Magnetic Disturbance")
+    plt.grid(alpha=0.3)
+    plt.legend()
+    plt.tight_layout()
+    plt.savefig(folder / f"february_disturbance_delta_{axis.lower()}.png", dpi=300)
+    plt.show()
+print("Disturbance geometry analysis completed.")
