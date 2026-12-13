@@ -1,0 +1,72 @@
+#              ************************************
+#              *****    GLOBAL ATTRIBUTES    ******
+#              ************************************
+#
+#     TITLE                           IMAP
+#     PROJECT                         SPDF
+#     DISCIPLINE                      Space Physics>Interplanetary Studies
+#                                     Solar Physics>Heliospheric Physics
+#     SOURCE_NAME                     IMAP> imap
+#     DATA_TYPE                       HELIO1HR>1 Hour Time Resolution from helioweb
+#     DESCRIPTOR                      position>sc positions
+#     DATA_VERSION                    1
+#     ADID_REF                        NSSD0110
+#     LOGICAL_FILE_ID                 imap_helio1hr_position_v01
+#     LOGICAL_SOURCE                  imap_helio1hr_position
+#     LOGICAL_SOURCE_DESCRIPTION      Position in heliocentric coordinates from SPDF Helioweb
+#     PI_NAME                         Natalia Papitashvili
+#     PI_AFFILIATION                  NASA/GSFC/SPDF
+#     MISSION_GROUP                   IMAP
+#     INSTRUMENT_TYPE                 Ephemeris/Attitude/Ancillary
+#     TIME_RESOLUTION                 1 hour
+#     LINK_TEXT                       Heliocentric Trajectories
+#     LINK_TITLE                      Documentation
+#     HTTP_LINK                       https://omniweb.gsfc.nasa.gov/coho/helios/heli.html
+#     DOI                             https://doi.org/10.48322/90ar-hx32
+#     CDAWEB_PARENTS                  imap_helio1hr_position_00000000_v01
+#                                     imap_helio1hr_position_20250925_v01
+#     CDFMAJOR                        COL_MAJOR
+#
+#              ************************************
+#              ****  RECORD VARYING VARIABLES  ****
+#              ************************************
+#
+#  1. Time, beginning of interval
+#  2. Distance from Sun to object
+#  3. Latitude in Solar Ecliptic Coordinate System (SE)
+#  4. Longitude in Solar Ecliptic Coordinate System (SE)
+#  5. Latitude in heliographic Rotating Coordinate System (HG)
+#  6. Longitude in Heliographic Rotating Coordinate System (HG)
+#  7. Latitude in heliographic Inertial Coordinate System (HGI)
+#  8. Longitude in heliographic Inertial Coordinate System (HGI)
+#
+EPOCH                          RAD_AU        SE_LAT        SE_LON        HG_LAT        HG_LON       HGI_LAT       HGI_LON
+dd-mm-yyyy hh:mm:ss.ms             AU           deg           deg           deg           deg           deg           deg
+31-07-2026 00:00:00.000       1.00510   -0.00100000       307.766       5.66900       33.3630       5.66900       231.411
+31-07-2026 01:00:00.000       1.00510   -0.00100000       307.806       5.67200       32.8120       5.67200       231.451
+31-07-2026 02:00:00.000       1.00510   -0.00100000       307.845       5.67500       32.2610       5.67500       231.490
+31-07-2026 03:00:00.000       1.00510   -0.00100000       307.885       5.67800       31.7090       5.67800       231.530
+31-07-2026 04:00:00.000       1.00510   -0.00100000       307.925       5.68100       31.1580       5.68100       231.570
+31-07-2026 05:00:00.000       1.00510   -0.00100000       307.965       5.68500       30.6070       5.68500       231.610
+31-07-2026 06:00:00.000       1.00510   -0.00100000       308.004       5.68800       30.0560       5.68800       231.650
+31-07-2026 07:00:00.000       1.00500   -0.00100000       308.044       5.69100       29.5050       5.69100       231.690
+31-07-2026 08:00:00.000       1.00500   -0.00100000       308.084       5.69400       28.9530       5.69400       231.729
+31-07-2026 09:00:00.000       1.00500   -0.00100000       308.124       5.69700       28.4020       5.69700       231.769
+31-07-2026 10:00:00.000       1.00500   -0.00100000       308.164       5.70000       27.8510       5.70000       231.809
+31-07-2026 11:00:00.000       1.00500   -0.00100000       308.203       5.70300       27.3000       5.70300       231.849
+31-07-2026 12:00:00.000       1.00500      -0.00000       308.243       5.70700       26.7490       5.70700       231.889
+31-07-2026 13:00:00.000       1.00500      -0.00000       308.283       5.71000       26.1980       5.71000       231.929
+31-07-2026 14:00:00.000       1.00500      -0.00000       308.323       5.71300       25.6460       5.71300       231.969
+31-07-2026 15:00:00.000       1.00500      -0.00000       308.362       5.71600       25.0950       5.71600       232.008
+31-07-2026 16:00:00.000       1.00500      -0.00000       308.402       5.71900       24.5440       5.71900       232.048
+31-07-2026 17:00:00.000       1.00500      -0.00000       308.442       5.72200       23.9930       5.72200       232.088
+31-07-2026 18:00:00.000       1.00500      -0.00000       308.482       5.72500       23.4420       5.72500       232.128
+31-07-2026 19:00:00.000       1.00500      -0.00000       308.522       5.72900       22.8910       5.72900       232.168
+31-07-2026 20:00:00.000       1.00500      -0.00000       308.561       5.73200       22.3390       5.73200       232.208
+31-07-2026 21:00:00.000       1.00500      -0.00000       308.601       5.73500       21.7880       5.73500       232.248
+31-07-2026 22:00:00.000       1.00500       0.00000       308.641       5.73800       21.2370       5.73800       232.287
+31-07-2026 23:00:00.000       1.00500       0.00000       308.681       5.74100       20.6860       5.74100       232.327
+01-08-2026 00:00:00.000       1.00500       0.00000       308.720       5.74400       20.1350       5.74400       232.367
+#  
+# Key Parameter and Survey data (labels K0,K1,K2) are preliminary browse data.
+# Generated by CDAWeb on: Tue Nov 24 18:10:27 2026

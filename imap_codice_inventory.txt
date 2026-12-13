@@ -1,0 +1,1513 @@
+
+======================================================================
+imap_codice_l2_hi-omni_20260731_v001.0003.cdf
+======================================================================
+Total variables: 58
+
+Variable: energy_h_minus
+Shape: (15,)
+CATDESC: Lower energy half-width for H
+FIELDNAM: H Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_h
+
+Variable: energy_h_plus
+Shape: (15,)
+CATDESC: Upper energy half-width for H
+FIELDNAM: H Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_h
+
+Variable: h
+Shape: (1442, 15)
+CATDESC: Differential intensity for H at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - H
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_h
+
+Variable: unc_h
+Shape: (1442, 15)
+CATDESC: Uncertainty in differential intensity for H at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - H
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_h
+
+Variable: energy_he3_minus
+Shape: (15,)
+CATDESC: Lower energy half-width for He3
+FIELDNAM: He3 Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_he3
+
+Variable: energy_he3_plus
+Shape: (15,)
+CATDESC: Upper energy half-width for He3
+FIELDNAM: He3 Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_he3
+
+Variable: he3
+Shape: (1442, 15)
+CATDESC: Differential intensity for He3 at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - He3
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_he3
+
+Variable: unc_he3
+Shape: (1442, 15)
+CATDESC: Uncertainty in differential intensity for He3 at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - He3
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_he3
+
+Variable: energy_he4_minus
+Shape: (15,)
+CATDESC: Lower energy half-width for He4
+FIELDNAM: He4 Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_he4
+
+Variable: energy_he4_plus
+Shape: (15,)
+CATDESC: Upper energy half-width for He4
+FIELDNAM: He4 Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_he4
+
+Variable: he4
+Shape: (1442, 15)
+CATDESC: Differential intensity for He4 at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - He4
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_he4
+
+Variable: unc_he4
+Shape: (1442, 15)
+CATDESC: Uncertainty in differential intensity for He4 at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - He4
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_he4
+
+Variable: energy_c_minus
+Shape: (18,)
+CATDESC: Lower energy half-width for C
+FIELDNAM: C Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_c
+
+Variable: energy_c_plus
+Shape: (18,)
+CATDESC: Upper energy half-width for C
+FIELDNAM: C Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_c
+
+Variable: c
+Shape: (1442, 18)
+CATDESC: Differential intensity for C at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - C
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_c
+
+Variable: unc_c
+Shape: (1442, 18)
+CATDESC: Uncertainty in differential intensity for C at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - C
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_c
+
+Variable: energy_o_minus
+Shape: (18,)
+CATDESC: Lower energy half-width for O
+FIELDNAM: O Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_o
+
+Variable: energy_o_plus
+Shape: (18,)
+CATDESC: Upper energy half-width for O
+FIELDNAM: O Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_o
+
+Variable: o
+Shape: (1442, 18)
+CATDESC: Differential intensity for O at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - O
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_o
+
+Variable: unc_o
+Shape: (1442, 18)
+CATDESC: Uncertainty in differential intensity for O at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - O
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_o
+
+Variable: energy_ne_mg_si_minus
+Shape: (15,)
+CATDESC: Lower energy half-width for Ne+Mg+Si
+FIELDNAM: Ne+Mg+Si Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_ne_mg_si
+
+Variable: energy_ne_mg_si_plus
+Shape: (15,)
+CATDESC: Upper energy half-width for Ne+Mg+Si
+FIELDNAM: Ne+Mg+Si Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_ne_mg_si
+
+Variable: ne_mg_si
+Shape: (1442, 15)
+CATDESC: Differential intensity for Ne+Mg+Si at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - Ne+Mg+Si
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_ne_mg_si
+
+Variable: unc_ne_mg_si
+Shape: (1442, 15)
+CATDESC: Uncertainty in differential intensity for Ne+Mg+Si at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - Ne+Mg+Si
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_ne_mg_si
+
+Variable: energy_fe_minus
+Shape: (18,)
+CATDESC: Lower energy half-width for Fe
+FIELDNAM: Fe Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_fe
+
+Variable: energy_fe_plus
+Shape: (18,)
+CATDESC: Upper energy half-width for Fe
+FIELDNAM: Fe Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_fe
+
+Variable: fe
+Shape: (1442, 18)
+CATDESC: Differential intensity for Fe at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - Fe
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_fe
+
+Variable: unc_fe
+Shape: (1442, 18)
+CATDESC: Uncertainty in differential intensity for Fe at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - Fe
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_fe
+
+Variable: energy_uh_minus
+Shape: (5,)
+CATDESC: Lower energy half-width for UH
+FIELDNAM: UH Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_uh
+
+Variable: energy_uh_plus
+Shape: (5,)
+CATDESC: Upper energy half-width for UH
+FIELDNAM: UH Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_uh
+
+Variable: uh
+Shape: (1442, 5)
+CATDESC: Differential intensity for Ultra-Heavy ions at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - Ultra-Heavy
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_uh
+
+Variable: unc_uh
+Shape: (1442, 5)
+CATDESC: Uncertainty in differential intensity for Ultra-Heavy ions at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - Ultra-Heavy
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_uh
+
+Variable: energy_junk_minus
+Shape: (1,)
+CATDESC: Lower energy half-width for Junk
+FIELDNAM: Junk Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_junk
+
+Variable: energy_junk_plus
+Shape: (1,)
+CATDESC: Upper energy half-width for Junk
+FIELDNAM: Junk Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+DEPEND_1: energy_junk
+
+Variable: junk
+Shape: (1442, 1)
+CATDESC: Differential intensity for Junk (unclassified counts) at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Differential Intensity - Junk
+VAR_TYPE: data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 16777216.0
+DEPEND_0: epoch
+DEPEND_1: energy_junk
+VAR_NOTES: Catch-all bin for counts that do not fall into any CoDICE Hi species classification bin.
+
+
+Variable: unc_junk
+Shape: (1442, 1)
+CATDESC: Uncertainty in differential intensity for Junk (unclassified counts) at root-2-spaced energy-per-nucleon channels
+FIELDNAM: Uncertainty - Junk
+VAR_TYPE: support_data
+UNITS: # / cm2 s sr MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 4096.0
+DEPEND_0: epoch
+DEPEND_1: energy_junk
+VAR_NOTES: Catch-all uncertainty bin for counts that do not fall into any CoDICE Hi species classification bin.
+
+
+Variable: data_quality
+Shape: (1442,)
+CATDESC: Data Quality (0=good, 1=suspect)
+FIELDNAM: Data Quality
+VAR_TYPE: data
+UNITS: 0=good
+FILLVAL: 255
+VALIDMIN: 0
+VALIDMAX: 1
+DEPEND_0: epoch
+VAR_NOTES: Quality flag propagated from the packet-level suspect bit. 0 = good data. 1 = suspect data. 255 = fill when no data are present.
+
+
+Variable: epoch_delta_minus
+Shape: (1442,)
+CATDESC: Time from acquisition start to acquisition center
+FIELDNAM: epoch delta minus
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 128000000000
+DEPEND_0: epoch
+
+Variable: epoch_delta_plus
+Shape: (1442,)
+CATDESC: Time from acquisition center to acquisition end
+FIELDNAM: epoch delta plus
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 128000000000
+DEPEND_0: epoch
+
+Variable: energy_h_label
+Shape: (15,)
+CATDESC: Energy-channel labels for H differential intensity
+FIELDNAM: H Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_h
+
+Variable: energy_he3_label
+Shape: (15,)
+CATDESC: Energy-channel labels for He3 differential intensity
+FIELDNAM: He3 Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_he3
+
+Variable: energy_he4_label
+Shape: (15,)
+CATDESC: Energy-channel labels for He4 differential intensity
+FIELDNAM: He4 Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_he4
+
+Variable: energy_c_label
+Shape: (18,)
+CATDESC: Energy-channel labels for C differential intensity
+FIELDNAM: C Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_c
+
+Variable: energy_o_label
+Shape: (18,)
+CATDESC: Energy-channel labels for O differential intensity
+FIELDNAM: O Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_o
+
+Variable: energy_ne_mg_si_label
+Shape: (15,)
+CATDESC: Energy-channel labels for Ne+Mg+Si differential intensity
+FIELDNAM: Ne+Mg+Si Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_ne_mg_si
+
+Variable: energy_fe_label
+Shape: (18,)
+CATDESC: Energy-channel labels for Fe differential intensity
+FIELDNAM: Fe Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_fe
+
+Variable: energy_uh_label
+Shape: (5,)
+CATDESC: Energy-channel labels for Ultra-Heavy differential intensity
+FIELDNAM: Ultra-Heavy Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_uh
+
+Variable: energy_junk_label
+Shape: (1,)
+CATDESC: Energy-channel labels for Junk differential intensity
+FIELDNAM: Junk Energy Channel Labels
+VAR_TYPE: metadata
+DEPEND_1: energy_junk
+
+Variable: energy_h
+Shape: (15,)
+CATDESC: Geometric mean energy per nucleon for H
+FIELDNAM: H Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_he3
+Shape: (15,)
+CATDESC: Geometric mean energy per nucleon for He3
+FIELDNAM: He3 Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_he4
+Shape: (15,)
+CATDESC: Geometric mean energy per nucleon for He4
+FIELDNAM: He4 Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_c
+Shape: (18,)
+CATDESC: Geometric mean energy per nucleon for C
+FIELDNAM: C Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_o
+Shape: (18,)
+CATDESC: Geometric mean energy per nucleon for O
+FIELDNAM: O Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_ne_mg_si
+Shape: (15,)
+CATDESC: Geometric mean energy per nucleon for Ne+Mg+Si
+FIELDNAM: Ne+Mg+Si Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_fe
+Shape: (18,)
+CATDESC: Geometric mean energy per nucleon for Fe
+FIELDNAM: Fe Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_uh
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Ultra-Heavy ions
+FIELDNAM: Ultra-Heavy Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: energy_junk
+Shape: (1,)
+CATDESC: Geometric mean energy per nucleon for Junk
+FIELDNAM: Junk Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 200.0
+
+Variable: epoch
+Shape: (1442,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155716869184000000
+
+======================================================================
+imap_codice_l2_lo-sw-species_20260731_v001.0003.cdf
+======================================================================
+Total variables: 44
+
+Variable: data_quality
+Shape: (360,)
+CATDESC: Indicates whether data quality is suspect (1).
+FIELDNAM: Data Quality
+VAR_TYPE: data
+UNITS:  
+FILLVAL: 255
+VALIDMIN: 0
+VALIDMAX: 1
+DEPEND_0: epoch
+
+Variable: nso_spin_sector
+Shape: (360,)
+CATDESC: Spin Sector When No Scan Operation (NSO) was activated
+FIELDNAM: NSO Spin Sector
+VAR_TYPE: support_data
+UNITS: spin sector
+FILLVAL: 255
+VALIDMIN: 0
+VALIDMAX: 255
+DEPEND_0: epoch
+VAR_NOTES: Indicates the spin sector when No Scan Operation (NSO) was activated. In NSO, the ESA voltage is set to the first step in the scan and remains fixed until the next cycle boundary.
+
+Variable: nso_esa_step
+Shape: (360,)
+CATDESC: Energy Step When No Scan Operation (NSO) was activated
+FIELDNAM: NSO Energy Step
+VAR_TYPE: support_data
+UNITS: energy step
+FILLVAL: 255
+VALIDMIN: 0
+VALIDMAX: 255
+DEPEND_0: epoch
+VAR_NOTES: Indicates the energy step when No Scan Operation (NSO) was activated. In NSO, the ESA voltage is set to the first step in the scan and remains fixed until the next cycle boundary.
+
+Variable: si
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind Si
+FIELDNAM: Sunward Differential Intensity - Si
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_si
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind Si
+FIELDNAM: Sunward Uncertainty - Si
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: fe_loq
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind Fe LoQ
+FIELDNAM: Sunward Differential Intensity - Fe LoQ
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_fe_loq
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind Fe LoQ
+FIELDNAM: Sunward Uncertainty - Fe LoQ
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: cplus5
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind C5+
+FIELDNAM: Sunward Differential Intensity - C5+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_cplus5
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind C5+
+FIELDNAM: Sunward Uncertainty - C5+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: oplus6
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind O6+
+FIELDNAM: Sunward Differential Intensity - O6+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_oplus6
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind O6+
+FIELDNAM: Sunward Uncertainty - O6+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: cplus4
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind C4+
+FIELDNAM: Sunward Differential Intensity - C4+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_cplus4
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind C4+
+FIELDNAM: Sunward Uncertainty - C4+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: cplus6
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind C6+
+FIELDNAM: Sunward Differential Intensity - C6+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_cplus6
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind C6+
+FIELDNAM: Sunward Uncertainty - C6+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: oplus8
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind O8+
+FIELDNAM: Sunward Differential Intensity - O8+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_oplus8
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind O8+
+FIELDNAM: Sunward Uncertainty - O8+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: oplus5
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind O5+
+FIELDNAM: Sunward Differential Intensity - O5+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_oplus5
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind O5+
+FIELDNAM: Sunward Uncertainty - O5+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: mg
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind Mg
+FIELDNAM: Sunward Differential Intensity - Mg
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_mg
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind Mg
+FIELDNAM: Sunward Uncertainty - Mg
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: heplus
+Shape: (360, 128, 1)
+CATDESC: heplus Pickup Ion Sunward Species
+FIELDNAM: Sunward - heplus
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_heplus
+Shape: (360, 128, 1)
+CATDESC: unc_heplus Pickup Ion Sunward Species uncertainty
+FIELDNAM: Sunward - unc_heplus
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: ne
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind Ne
+FIELDNAM: Sunward Differential Intensity - Ne
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_ne
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind Ne
+FIELDNAM: Sunward Uncertainty - Ne
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: oplus7
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind O7+
+FIELDNAM: Sunward Differential Intensity - O7+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_oplus7
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind O7+
+FIELDNAM: Sunward Uncertainty - O7+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: heplusplus
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind He++
+FIELDNAM: Sunward Differential Intensity - He++
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_heplusplus
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind He++
+FIELDNAM: Sunward Uncertainty - He++
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: fe_hiq
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind Fe HiQ
+FIELDNAM: Sunward Differential Intensity - Fe HiQ
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_fe_hiq
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind Fe HiQ
+FIELDNAM: Sunward Uncertainty - Fe HiQ
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: hplus
+Shape: (360, 128, 1)
+CATDESC: Differential intensity from sunward-looking detectors measuring solar-wind H+
+FIELDNAM: Sunward Differential Intensity - H+
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_hplus
+Shape: (360, 128, 1)
+CATDESC: Uncertainty in differential intensity from sunward-looking detectors measuring solar-wind H+
+FIELDNAM: Sunward Uncertainty - H+
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: cnoplus
+Shape: (360, 128, 1)
+CATDESC: cnoplus Pickup Ion Sunward Species
+FIELDNAM: Sunward - cnoplus
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: unc_cnoplus
+Shape: (360, 128, 1)
+CATDESC: unc_cnoplus Pickup Ion Sunward Species uncertainty
+FIELDNAM: Sunward - unc_cnoplus
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-keV/q)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 1e+20
+DEPEND_0: epoch
+DEPEND_1: energy_per_charge
+DEPEND_2: spin_sector
+
+Variable: epoch_delta_minus
+Shape: (360,)
+CATDESC: Time from acquisition start to acquisition center
+FIELDNAM: epoch_delta_minus
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 128000000000
+DEPEND_0: epoch
+
+Variable: epoch_delta_plus
+Shape: (360,)
+CATDESC: Time from acquisition center to acquisition end
+FIELDNAM: epoch_delta_plus
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 128000000000
+DEPEND_0: epoch
+
+Variable: energy_per_charge_label
+Shape: (128,)
+CATDESC: Energy per charge
+FIELDNAM: Energy per charge
+VAR_TYPE: metadata
+DEPEND_1: energy_per_charge
+
+Variable: energy_per_charge
+Shape: (128,)
+CATDESC: Energy per charge
+FIELDNAM: Energy per charge
+VAR_TYPE: support_data
+UNITS: keV/e
+FILLVAL: -1e+31
+VALIDMIN: 0.00288
+VALIDMAX: 81.216
+
+Variable: epoch
+Shape: (360,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155716869184000000
+
+Variable: esa_step
+Shape: (128,)
+CATDESC: Energy per charge (E/q) sweeping step
+FIELDNAM: Energy Index
+VAR_TYPE: support_data
+UNITS:  
+FILLVAL: 254
+VALIDMIN: 0
+VALIDMAX: 127
+
+Variable: esa_step_label
+Shape: (128,)
+CATDESC: ESA Step
+FIELDNAM: ESA Step
+VAR_TYPE: metadata
+DEPEND_1: esa_step
+
+Variable: spin_sector
+Shape: (1,)
+CATDESC: Spin sector indicating range of spin angles
+FIELDNAM: Spin Sector Index
+VAR_TYPE: support_data
+UNITS:  
+FILLVAL: 254
+VALIDMIN: 0
+VALIDMAX: 12
+
+Variable: spin_sector_label
+Shape: (1,)
+CATDESC: Spin Sector
+FIELDNAM: Spin Sector
+VAR_TYPE: metadata
+DEPEND_1: spin_sector
+
+======================================================================
+imap_codice_l3a_lo-partial-densities_20260731_v001.0003.cdf
+======================================================================
+Total variables: 16
+
+Variable: epoch
+Shape: (360,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: Epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155630469184000000
+
+Variable: epoch_delta
+Shape: (360,)
+CATDESC: Epoch delta
+FIELDNAM: Epoch Delta
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 999999999999999
+DEPEND_0: epoch
+
+Variable: hplus_partial_density
+Shape: (360,)
+CATDESC: Partial density of H+
+FIELDNAM: Partial density of H+
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: heplusplus_partial_density
+Shape: (360,)
+CATDESC: Partial density of He++
+FIELDNAM: Partial density of He++
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: cplus4_partial_density
+Shape: (360,)
+CATDESC: Partial density of C+4
+FIELDNAM: Partial density of C+4
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: cplus5_partial_density
+Shape: (360,)
+CATDESC: Partial density of C+5
+FIELDNAM: Partial density of C+5
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: cplus6_partial_density
+Shape: (360,)
+CATDESC: Partial density of C+6
+FIELDNAM: Partial density of C+6
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: oplus5_partial_density
+Shape: (360,)
+CATDESC: Partial density of O+5
+FIELDNAM: Partial density of O+5
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: oplus6_partial_density
+Shape: (360,)
+CATDESC: Partial density of O+6
+FIELDNAM: Partial density of O+6
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: oplus7_partial_density
+Shape: (360,)
+CATDESC: Partial density of O+7
+FIELDNAM: Partial density of O+7
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: oplus8_partial_density
+Shape: (360,)
+CATDESC: Partial density of O+8
+FIELDNAM: Partial density of O+8
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: ne_partial_density
+Shape: (360,)
+CATDESC: Partial density of Ne
+FIELDNAM: Partial density of Ne
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: mg_partial_density
+Shape: (360,)
+CATDESC: Partial density of Mg
+FIELDNAM: Partial density of Mg
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: si_partial_density
+Shape: (360,)
+CATDESC: Partial density of Si
+FIELDNAM: Partial density of Si
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: fe_loq_partial_density
+Shape: (360,)
+CATDESC: Partial density of Fe (low Q)
+FIELDNAM: Partial density of Fe (low Q)
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: fe_hiq_partial_density
+Shape: (360,)
+CATDESC: Partial density of Fe (high Q)
+FIELDNAM: Partial density of Fe (high Q)
+VAR_TYPE: data
+UNITS: #/cm^3
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+======================================================================
+imap_codice_l3a_lo-sw-charge-state-distributions_20260731_v001.0004.cdf
+======================================================================
+Total variables: 6
+
+Variable: epoch
+Shape: (120,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: Epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155630469184000000
+
+Variable: epoch_delta
+Shape: (120,)
+CATDESC: Epoch delta
+FIELDNAM: Epoch Delta
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 999999999999999
+DEPEND_0: epoch
+
+Variable: oxygen_charge_state_distribution
+Shape: (120, 4)
+CATDESC: Oxygen charge state relative abundances
+FIELDNAM: O charge state abundances
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: oxygen_charge_state
+
+Variable: carbon_charge_state_distribution
+Shape: (120, 3)
+CATDESC: Carbon charge state relative abundances
+FIELDNAM: C charge state abundances
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: carbon_charge_state
+
+Variable: oxygen_charge_state
+Shape: (4,)
+CATDESC: Oxygen charge state
+FIELDNAM: O Charge
+VAR_TYPE: support_data
+UNITS:  
+FILLVAL: -128
+VALIDMIN: 0
+VALIDMAX: 8
+
+Variable: carbon_charge_state
+Shape: (3,)
+CATDESC: Carbon charge state
+FIELDNAM: C Charge
+VAR_TYPE: support_data
+UNITS:  
+FILLVAL: -128
+VALIDMIN: 0
+VALIDMAX: 6
+
+======================================================================
+imap_codice_l3a_lo-sw-ratios_20260731_v001.0003.cdf
+======================================================================
+Total variables: 9
+
+Variable: epoch
+Shape: (120,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: Epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155630469184000000
+
+Variable: epoch_delta
+Shape: (120,)
+CATDESC: Epoch delta
+FIELDNAM: Epoch Delta
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 999999999999999
+DEPEND_0: epoch
+
+Variable: c_to_o_ratio
+Shape: (120,)
+CATDESC: Elemental Abundance Ratio C to O
+FIELDNAM: Ratio C to O
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: mg_to_o_ratio
+Shape: (120,)
+CATDESC: Elemental Abundance Ratio Mg to O
+FIELDNAM: Ratio Mg to O
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: fe_to_o_ratio
+Shape: (120,)
+CATDESC: Elemental Abundance Ratio Fe to O
+FIELDNAM: Ratio Fe to O
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: c6_to_c5_ratio
+Shape: (120,)
+CATDESC: Charge State Ratio C6 to C5
+FIELDNAM: Ratio C6 to C5
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: c6_to_c4_ratio
+Shape: (120,)
+CATDESC: Charge State Ratio C6 to C4
+FIELDNAM: Ratio C6 to C4
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: o7_to_o6_ratio
+Shape: (120,)
+CATDESC: Charge State Ratio O7 to O6
+FIELDNAM: Ratio 07 to O6
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+
+Variable: felo_to_fehi_ratio
+Shape: (120,)
+CATDESC: Charge State Ratio Fe Low (+6 - +12) to Fe High (+13 - +17)
+FIELDNAM: Ratio FeLo to FeHi
+VAR_TYPE: data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch

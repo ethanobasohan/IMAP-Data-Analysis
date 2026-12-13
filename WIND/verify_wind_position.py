@@ -1,0 +1,22 @@
+import cdflib
+import numpy as np
+cdf = cdflib.CDF("wi_h0_mfi_20260731_v04.cdf")
+print("GLOBAL METADATA:")
+print(cdf.globalattsget())
+print("\nPGSE POSITION METADATA:")
+print(cdf.varinq("PGSE"))
+attrs = cdf.varattsget("PGSE")
+print(attrs)
+data = np.asarray(cdf.varget("PGSE"))
+print("\nShape:", data.shape)
+print("\nFirst five records:")
+print(data[:5])
+valid = np.all(np.isfinite(data) & (np.abs(data) < 1e30), axis=1)
+print("\nFirst five non-fill records:")
+print(data[valid][:5])
+print("\nMEAN RAW POSITION:")
+print(np.mean(data[valid], axis=0))
+print("\nTIME VARIABLE METADATA:")
+time_var = attrs["DEPEND_0"]
+print(cdf.varinq(time_var))
+print(cdf.varattsget(time_var))

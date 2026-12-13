@@ -1,0 +1,7 @@
+*.cdf
+*.npz
+*.csv
+__pycache__/
+.venv/
+IMAP-Data-Analysis/
+desktop.ini

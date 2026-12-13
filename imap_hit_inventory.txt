@@ -1,0 +1,5929 @@
+Files found: 4
+
+======================================================================
+imap_hit_l2_macropixel-intensity_20260731_v001.0003.cdf
+======================================================================
+Total variables: 62
+
+Variable: dynamic_threshold_state
+Shape: (144,)
+CATDESC: Raw dynamic threshold state per integration
+FIELDNAM: Dynamic threshold state
+VAR_TYPE: data
+UNITS:  
+FILLVAL: 255
+VALIDMIN: 0
+VALIDMAX: 3
+DEPEND_0: epoch
+
+Variable: h_macropixel_intensity
+Shape: (144, 3, 15, 8)
+CATDESC: H Macropixel Intensity
+FIELDNAM: H Intensity Macropixel
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+DELTA_PLUS_VAR: h_total_uncert_plus
+DELTA_MINUS_VAR: h_total_uncert_minus
+
+Variable: h_energy_delta_minus
+Shape: (3,)
+CATDESC: H energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: H energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: h_energy_mean
+
+Variable: h_energy_delta_plus
+Shape: (3,)
+CATDESC: H energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: H energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: h_energy_mean
+
+Variable: he4_macropixel_intensity
+Shape: (144, 2, 15, 8)
+CATDESC: He4 Macropixel Intensity
+FIELDNAM: He4 Intensity Macropixel
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+DELTA_PLUS_VAR: he4_total_uncert_plus
+DELTA_MINUS_VAR: he4_total_uncert_minus
+
+Variable: he4_energy_delta_minus
+Shape: (2,)
+CATDESC: He4 energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: He4 energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he4_energy_mean
+
+Variable: he4_energy_delta_plus
+Shape: (2,)
+CATDESC: He4 energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: He4 energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he4_energy_mean
+
+Variable: cno_macropixel_intensity
+Shape: (144, 2, 15, 8)
+CATDESC: C, N, O Macropixel Intensity
+FIELDNAM: CNO Intensity Macropixel
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+DELTA_PLUS_VAR: cno_total_uncert_plus
+DELTA_MINUS_VAR: cno_total_uncert_minus
+
+Variable: cno_energy_delta_minus
+Shape: (2,)
+CATDESC: C, N, O energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: CNO energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: cno_energy_mean
+
+Variable: cno_energy_delta_plus
+Shape: (2,)
+CATDESC: C, N, O energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: CNO energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: cno_energy_mean
+
+Variable: nemgsi_macropixel_intensity
+Shape: (144, 2, 15, 8)
+CATDESC: NeMgSi Macropixel Intensity
+FIELDNAM: NeMgSi Intensity Macropixel
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+DELTA_PLUS_VAR: nemgsi_total_uncert_plus
+DELTA_MINUS_VAR: nemgsi_total_uncert_minus
+
+Variable: nemgsi_energy_delta_minus
+Shape: (2,)
+CATDESC: Ne, Mg, Si energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: NeMgSi energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: nemgsi_energy_mean
+
+Variable: nemgsi_energy_delta_plus
+Shape: (2,)
+CATDESC: Ne, Mg, Si energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: NeMgSi energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: nemgsi_energy_mean
+
+Variable: fe_macropixel_intensity
+Shape: (144, 1, 15, 8)
+CATDESC: Fe Macropixel Intensity
+FIELDNAM: Fe Intensity Macropixel
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+DELTA_PLUS_VAR: fe_total_uncert_plus
+DELTA_MINUS_VAR: fe_total_uncert_minus
+
+Variable: fe_energy_delta_minus
+Shape: (1,)
+CATDESC: Fe energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Fe energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: fe_energy_mean
+
+Variable: fe_energy_delta_plus
+Shape: (1,)
+CATDESC: Fe energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Fe energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: fe_energy_mean
+
+Variable: h_stat_uncert_plus
+Shape: (144, 3, 15, 8)
+CATDESC: Plus statistical uncertainty for H Macropixel
+FIELDNAM: H plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: h_stat_uncert_minus
+Shape: (144, 3, 15, 8)
+CATDESC: Minus statistical uncertainty for H Macropixel
+FIELDNAM: H minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: nemgsi_stat_uncert_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus statistical uncertainty for Ne, Mg, Si Macropixel
+FIELDNAM: NeMgSi plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: nemgsi_stat_uncert_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus statistical uncertainty for Ne, Mg, Si Macropixel
+FIELDNAM: NeMgSi minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: he4_stat_uncert_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus statistical uncertainty for He4 Macropixel
+FIELDNAM: He4 plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: he4_stat_uncert_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus statistical uncertainty for He4 Macropixel
+FIELDNAM: He4 minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: fe_stat_uncert_plus
+Shape: (144, 1, 15, 8)
+CATDESC: Plus statistical uncertainty for Fe Macropixel
+FIELDNAM: Fe plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: fe_stat_uncert_minus
+Shape: (144, 1, 15, 8)
+CATDESC: Minus statistical uncertainty for Fe Macropixel
+FIELDNAM: Fe minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: cno_stat_uncert_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus statistical uncertainty for C, N, O Macropixel
+FIELDNAM: CNO plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: cno_stat_uncert_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus statistical uncertainty for C, N, O Macropixel
+FIELDNAM: CNO minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: h_sys_err_minus
+Shape: (144, 3, 15, 8)
+CATDESC: Minus systematic uncertainty for H Macropixel
+FIELDNAM: H minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: h_sys_err_plus
+Shape: (144, 3, 15, 8)
+CATDESC: Plus systematic uncertainty for H Macropixel
+FIELDNAM: H Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: h_total_uncert_minus
+Shape: (144, 3, 15, 8)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for H Macropixel
+FIELDNAM: H minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: h_total_uncert_plus
+Shape: (144, 3, 15, 8)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for H Macropixel
+FIELDNAM: H plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: he4_sys_err_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus systematic uncertainty for He4 Macropixel
+FIELDNAM: He4 minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: he4_sys_err_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus systematic uncertainty for He4 Macropixel
+FIELDNAM: He4 Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: he4_total_uncert_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for He4 Macropixel
+FIELDNAM: He4 minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: he4_total_uncert_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for He4 Macropixel
+FIELDNAM: He4 plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: cno_sys_err_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus systematic uncertainty for C, N, O Macropixel
+FIELDNAM: CNO minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: cno_sys_err_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus systematic uncertainty for C, N, O Macropixel
+FIELDNAM: CNO Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: cno_total_uncert_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for C, N, O Macropixel
+FIELDNAM: CNO minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: cno_total_uncert_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for C, N, O Macropixel
+FIELDNAM: CNO plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: nemgsi_sys_err_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus systematic uncertainty for Ne, Mg, Si Macropixel
+FIELDNAM: NeMgSi minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: nemgsi_sys_err_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus systematic uncertainty for Ne, Mg, Si Macropixel
+FIELDNAM: NeMgSi Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: nemgsi_total_uncert_minus
+Shape: (144, 2, 15, 8)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ne, Mg, Si Macropixel
+FIELDNAM: NeMgSi minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: nemgsi_total_uncert_plus
+Shape: (144, 2, 15, 8)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ne, Mg, Si Macropixel
+FIELDNAM: NeMgSi plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: fe_sys_err_minus
+Shape: (144, 1, 15, 8)
+CATDESC: Minus systematic uncertainty for Fe Macropixel
+FIELDNAM: Fe minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: fe_sys_err_plus
+Shape: (144, 1, 15, 8)
+CATDESC: Plus systematic uncertainty for Fe Macropixel
+FIELDNAM: Fe Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: fe_total_uncert_minus
+Shape: (144, 1, 15, 8)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Fe Macropixel
+FIELDNAM: Fe minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: fe_total_uncert_plus
+Shape: (144, 1, 15, 8)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Fe Macropixel
+FIELDNAM: Fe plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DEPEND_2: azimuth
+DEPEND_3: zenith
+
+Variable: epoch_delta
+Shape: (144,)
+CATDESC: Epoch delta
+FIELDNAM: Epoch Delta
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 86000000000000
+DEPEND_0: epoch
+
+Variable: zenith_label
+Shape: (8,)
+CATDESC: Angle from the spin axis (0 deg.) to anti-spin axis (180 deg.) in 8 bins
+FIELDNAM: Zenith Angle
+VAR_TYPE: metadata
+DEPEND_1: zenith
+
+Variable: azimuth_label
+Shape: (15,)
+CATDESC: Spin angle in 15 bins (0 deg. is zero of spin phase)
+FIELDNAM: Azimuth Angle
+VAR_TYPE: metadata
+DEPEND_1: azimuth
+
+Variable: h_energy_mean_label
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for H
+FIELDNAM: H Energy
+VAR_TYPE: metadata
+DEPEND_1: h_energy_mean
+
+Variable: he4_energy_mean_label
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for He4
+FIELDNAM: He4 Energy
+VAR_TYPE: metadata
+DEPEND_1: he4_energy_mean
+
+Variable: cno_energy_mean_label
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for CNO
+FIELDNAM: CNO Energy
+VAR_TYPE: metadata
+DEPEND_1: cno_energy_mean
+
+Variable: nemgsi_energy_mean_label
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for NeMgSi
+FIELDNAM: NeMgSi Energy
+VAR_TYPE: metadata
+DEPEND_1: nemgsi_energy_mean
+
+Variable: fe_energy_mean_label
+Shape: (1,)
+CATDESC: Geometric mean energy per nucleon for Fe
+FIELDNAM: Fe Energy
+VAR_TYPE: metadata
+DEPEND_1: fe_energy_mean
+
+Variable: zenith
+Shape: (8,)
+CATDESC: Angle from the spin axis (0 deg.) to anti-spin axis (180 deg.) in 8 bins
+FIELDNAM: Zenith
+VAR_TYPE: support_data
+UNITS: Deg
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: azimuth
+Shape: (15,)
+CATDESC: Spin angle in 15 bins (0 deg. is zero of spin phase)
+FIELDNAM: Azimuth
+VAR_TYPE: support_data
+UNITS: Deg
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: h_energy_mean
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for H
+FIELDNAM: H Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: h_energy_delta_plus
+DELTA_MINUS_VAR: h_energy_delta_minus
+
+Variable: he4_energy_mean
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for He4
+FIELDNAM: He4 Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he4_energy_delta_plus
+DELTA_MINUS_VAR: he4_energy_delta_minus
+
+Variable: cno_energy_mean
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for CNO
+FIELDNAM: CNO Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: cno_energy_delta_plus
+DELTA_MINUS_VAR: cno_energy_delta_minus
+
+Variable: nemgsi_energy_mean
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for NeMgSi
+FIELDNAM: NeMgSi Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: nemgsi_energy_delta_plus
+DELTA_MINUS_VAR: nemgsi_energy_delta_minus
+
+Variable: fe_energy_mean
+Shape: (1,)
+CATDESC: Geometric mean energy per nucleon for Fe
+FIELDNAM: Fe Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: fe_energy_delta_plus
+DELTA_MINUS_VAR: fe_energy_delta_minus
+
+Variable: epoch
+Shape: (144,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155716869184000000
+DELTA_PLUS_VAR: epoch_delta
+DELTA_MINUS_VAR: epoch_delta
+
+======================================================================
+imap_hit_l2_standard-intensity_20260731_v001.0004.cdf
+======================================================================
+Total variables: 189
+
+Variable: dynamic_threshold_state
+Shape: (1440,)
+CATDESC: Raw dynamic threshold state per integration
+FIELDNAM: Dynamic threshold state
+VAR_TYPE: data
+UNITS:  
+FILLVAL: 255
+VALIDMIN: 0
+VALIDMAX: 3
+DEPEND_0: epoch
+
+Variable: h_standard_intensity
+Shape: (1440, 12)
+CATDESC: H Standard Omnidirectional Intensity in 12 energy bins
+FIELDNAM: H Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DELTA_PLUS_VAR: h_total_uncert_plus
+DELTA_MINUS_VAR: h_total_uncert_minus
+
+Variable: h_stat_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus statistical uncertainty for H
+FIELDNAM: H minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_stat_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus statistical uncertainty for H
+FIELDNAM: H plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_energy_delta_minus
+Shape: (12,)
+CATDESC: H energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: H energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: h_energy_mean
+
+Variable: h_energy_delta_plus
+Shape: (12,)
+CATDESC: H energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: H energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: h_energy_mean
+
+Variable: he3_standard_intensity
+Shape: (1440, 11)
+CATDESC: He3 Standard Omnidirectional Intensity in 11 energy bins
+FIELDNAM: He3 Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+DELTA_PLUS_VAR: he3_total_uncert_plus
+DELTA_MINUS_VAR: he3_total_uncert_minus
+
+Variable: he3_stat_uncert_minus
+Shape: (1440, 11)
+CATDESC: Minus statistical uncertainty for He3
+FIELDNAM: He3 minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_stat_uncert_plus
+Shape: (1440, 11)
+CATDESC: Plus statistical uncertainty for He3
+FIELDNAM: He3 plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_energy_delta_minus
+Shape: (11,)
+CATDESC: He3 energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: He3 energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he3_energy_mean
+
+Variable: he3_energy_delta_plus
+Shape: (11,)
+CATDESC: He3 energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: He3 energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he3_energy_mean
+
+Variable: he4_standard_intensity
+Shape: (1440, 12)
+CATDESC: He4 Standard Omnidirectional Intensity in 12 energy bins
+FIELDNAM: He4 Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DELTA_PLUS_VAR: he4_total_uncert_plus
+DELTA_MINUS_VAR: he4_total_uncert_minus
+
+Variable: he4_stat_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus statistical uncertainty for He4
+FIELDNAM: He4 minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_stat_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus statistical uncertainty for He4
+FIELDNAM: He4 plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_energy_delta_minus
+Shape: (12,)
+CATDESC: He4 energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: He4 energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he4_energy_mean
+
+Variable: he4_energy_delta_plus
+Shape: (12,)
+CATDESC: He4 energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: He4 energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he4_energy_mean
+
+Variable: he_standard_intensity
+Shape: (1440, 11)
+CATDESC: He (total) Standard Omnidirectional Intensity in 11 energy bins
+FIELDNAM: He Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+DELTA_PLUS_VAR: he_total_uncert_plus
+DELTA_MINUS_VAR: he_total_uncert_minus
+
+Variable: he_stat_uncert_minus
+Shape: (1440, 11)
+CATDESC: Minus statistical uncertainty for He
+FIELDNAM: He minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_stat_uncert_plus
+Shape: (1440, 11)
+CATDESC: Plus statistical uncertainty for He
+FIELDNAM: He plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_energy_delta_minus
+Shape: (11,)
+CATDESC: He energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: He energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he_energy_mean
+
+Variable: he_energy_delta_plus
+Shape: (11,)
+CATDESC: He energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: He energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he_energy_mean
+
+Variable: c_standard_intensity
+Shape: (1440, 12)
+CATDESC: C Standard Omnidirectional Intensity in 12 energy bins
+FIELDNAM: C Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+DELTA_PLUS_VAR: c_total_uncert_plus
+DELTA_MINUS_VAR: c_total_uncert_minus
+
+Variable: c_stat_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus statistical uncertainty for C
+FIELDNAM: C minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_stat_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus statistical uncertainty for C
+FIELDNAM: C plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_energy_delta_minus
+Shape: (12,)
+CATDESC: C energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: C energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: c_energy_mean
+
+Variable: c_energy_delta_plus
+Shape: (12,)
+CATDESC: C energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: C energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: c_energy_mean
+
+Variable: n_standard_intensity
+Shape: (1440, 12)
+CATDESC: N Standard Omnidirectional Intensity in 12 energy bins
+FIELDNAM: N Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+DELTA_PLUS_VAR: n_total_uncert_plus
+DELTA_MINUS_VAR: n_total_uncert_minus
+
+Variable: n_stat_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus statistical uncertainty for N
+FIELDNAM: N minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_stat_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus statistical uncertainty for N
+FIELDNAM: N plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_energy_delta_minus
+Shape: (12,)
+CATDESC: N energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: N energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: n_energy_mean
+
+Variable: n_energy_delta_plus
+Shape: (12,)
+CATDESC: N energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: N energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: n_energy_mean
+
+Variable: o_standard_intensity
+Shape: (1440, 12)
+CATDESC: O Standard Omnidirectional Intensity in 12 energy bins
+FIELDNAM: O Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+DELTA_PLUS_VAR: o_total_uncert_plus
+DELTA_MINUS_VAR: o_total_uncert_minus
+
+Variable: o_stat_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus statistical uncertainty for O
+FIELDNAM: O minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_stat_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus statistical uncertainty for O
+FIELDNAM: O plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_energy_delta_minus
+Shape: (12,)
+CATDESC: O energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: O energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: o_energy_mean
+
+Variable: o_energy_delta_plus
+Shape: (12,)
+CATDESC: O energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: O energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: o_energy_mean
+
+Variable: ne_standard_intensity
+Shape: (1440, 13)
+CATDESC: Ne Standard Omnidirectional Intensity in 13 energy bins
+FIELDNAM: Ne Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+DELTA_PLUS_VAR: ne_total_uncert_plus
+DELTA_MINUS_VAR: ne_total_uncert_minus
+
+Variable: ne_stat_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus statistical uncertainty for Ne
+FIELDNAM: Ne minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_stat_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus statistical uncertainty for Ne
+FIELDNAM: Ne plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_energy_delta_minus
+Shape: (13,)
+CATDESC: Ne energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ne energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ne_energy_mean
+
+Variable: ne_energy_delta_plus
+Shape: (13,)
+CATDESC: Ne energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ne energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ne_energy_mean
+
+Variable: na_standard_intensity
+Shape: (1440, 8)
+CATDESC: Na Standard Omnidirectional Intensity in 8 energy bins
+FIELDNAM: Na Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+DELTA_PLUS_VAR: na_total_uncert_plus
+DELTA_MINUS_VAR: na_total_uncert_minus
+
+Variable: na_stat_uncert_minus
+Shape: (1440, 8)
+CATDESC: Minus statistical uncertainty for Na
+FIELDNAM: Na minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_stat_uncert_plus
+Shape: (1440, 8)
+CATDESC: Plus statistical uncertainty for Na
+FIELDNAM: Na plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_energy_delta_minus
+Shape: (8,)
+CATDESC: Na energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Na energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: na_energy_mean
+
+Variable: na_energy_delta_plus
+Shape: (8,)
+CATDESC: Na energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Na energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: na_energy_mean
+
+Variable: mg_standard_intensity
+Shape: (1440, 14)
+CATDESC: Mg Standard Omnidirectional Intensity in 14 energy bins
+FIELDNAM: Mg Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+DELTA_PLUS_VAR: mg_total_uncert_plus
+DELTA_MINUS_VAR: mg_total_uncert_minus
+
+Variable: mg_stat_uncert_minus
+Shape: (1440, 14)
+CATDESC: Minus statistical uncertainty for Mg
+FIELDNAM: Mg minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_stat_uncert_plus
+Shape: (1440, 14)
+CATDESC: Plus statistical uncertainty for Mg
+FIELDNAM: Mg plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_energy_delta_minus
+Shape: (14,)
+CATDESC: Mg energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Mg energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: mg_energy_mean
+
+Variable: mg_energy_delta_plus
+Shape: (14,)
+CATDESC: Mg energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Mg energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: mg_energy_mean
+
+Variable: al_standard_intensity
+Shape: (1440, 9)
+CATDESC: Al Standard Omnidirectional Intensity in 9 energy bins
+FIELDNAM: Al Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+DELTA_PLUS_VAR: al_total_uncert_plus
+DELTA_MINUS_VAR: al_total_uncert_minus
+
+Variable: al_stat_uncert_minus
+Shape: (1440, 9)
+CATDESC: Minus statistical uncertainty for Al
+FIELDNAM: Al minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_stat_uncert_plus
+Shape: (1440, 9)
+CATDESC: Plus statistical uncertainty for Al
+FIELDNAM: Al plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_energy_delta_minus
+Shape: (9,)
+CATDESC: Al energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Al energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: al_energy_mean
+
+Variable: al_energy_delta_plus
+Shape: (9,)
+CATDESC: Al energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Al energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: al_energy_mean
+
+Variable: si_standard_intensity
+Shape: (1440, 14)
+CATDESC: Si Standard Omnidirectional Intensity in 14 energy bins
+FIELDNAM: Si Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+DELTA_PLUS_VAR: si_total_uncert_plus
+DELTA_MINUS_VAR: si_total_uncert_minus
+
+Variable: si_stat_uncert_minus
+Shape: (1440, 14)
+CATDESC: Minus statistical uncertainty for Si
+FIELDNAM: Si minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_stat_uncert_plus
+Shape: (1440, 14)
+CATDESC: Plus statistical uncertainty for Si
+FIELDNAM: Si plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_energy_delta_minus
+Shape: (14,)
+CATDESC: Si energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Si energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: si_energy_mean
+
+Variable: si_energy_delta_plus
+Shape: (14,)
+CATDESC: Si energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Si energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: si_energy_mean
+
+Variable: s_standard_intensity
+Shape: (1440, 13)
+CATDESC: S Standard Omnidirectional Intensity in 13 energy bins
+FIELDNAM: S Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+DELTA_PLUS_VAR: s_total_uncert_plus
+DELTA_MINUS_VAR: s_total_uncert_minus
+
+Variable: s_stat_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus statistical uncertainty for S
+FIELDNAM: S minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_stat_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus statistical uncertainty for S
+FIELDNAM: S plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_energy_delta_minus
+Shape: (13,)
+CATDESC: S energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: S energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: s_energy_mean
+
+Variable: s_energy_delta_plus
+Shape: (13,)
+CATDESC: S energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: S energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: s_energy_mean
+
+Variable: ar_standard_intensity
+Shape: (1440, 13)
+CATDESC: Ar Standard Omnidirectional Intensity in 13 energy bins
+FIELDNAM: Ar Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+DELTA_PLUS_VAR: ar_total_uncert_plus
+DELTA_MINUS_VAR: ar_total_uncert_minus
+
+Variable: ar_stat_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus statistical uncertainty for Ar
+FIELDNAM: Ar minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_stat_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus statistical uncertainty for Ar
+FIELDNAM: Ar plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_energy_delta_minus
+Shape: (13,)
+CATDESC: Ar energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ar energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ar_energy_mean
+
+Variable: ar_energy_delta_plus
+Shape: (13,)
+CATDESC: Ar energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ar energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ar_energy_mean
+
+Variable: ca_standard_intensity
+Shape: (1440, 13)
+CATDESC: Ca Standard Omnidirectional Intensity in 13 energy bins
+FIELDNAM: Ca Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+DELTA_PLUS_VAR: ca_total_uncert_plus
+DELTA_MINUS_VAR: ca_total_uncert_minus
+
+Variable: ca_stat_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus statistical uncertainty for Ca
+FIELDNAM: Ca minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_stat_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus statistical uncertainty for Ca
+FIELDNAM: Ca plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_energy_delta_minus
+Shape: (13,)
+CATDESC: Ca energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ca energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ca_energy_mean
+
+Variable: ca_energy_delta_plus
+Shape: (13,)
+CATDESC: Ca energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ca energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ca_energy_mean
+
+Variable: fe_standard_intensity
+Shape: (1440, 16)
+CATDESC: Fe Standard Omnidirectional Intensity in 16 energy bins
+FIELDNAM: Fe Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DELTA_PLUS_VAR: fe_total_uncert_plus
+DELTA_MINUS_VAR: fe_total_uncert_minus
+
+Variable: fe_stat_uncert_minus
+Shape: (1440, 16)
+CATDESC: Minus statistical uncertainty for Fe
+FIELDNAM: Fe minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_stat_uncert_plus
+Shape: (1440, 16)
+CATDESC: Plus statistical uncertainty for Fe
+FIELDNAM: Fe plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_energy_delta_minus
+Shape: (16,)
+CATDESC: Fe energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Fe energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: fe_energy_mean
+
+Variable: fe_energy_delta_plus
+Shape: (16,)
+CATDESC: Fe energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Fe energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: fe_energy_mean
+
+Variable: ni_standard_intensity
+Shape: (1440, 9)
+CATDESC: Ni Standard Omnidirectional Intensity in 9 energy bins
+FIELDNAM: Ni Intensity Standard
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+DELTA_PLUS_VAR: ni_total_uncert_plus
+DELTA_MINUS_VAR: ni_total_uncert_minus
+
+Variable: ni_stat_uncert_minus
+Shape: (1440, 9)
+CATDESC: Minus statistical uncertainty for Ni
+FIELDNAM: Ni minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_stat_uncert_plus
+Shape: (1440, 9)
+CATDESC: Plus statistical uncertainty for Ni
+FIELDNAM: Ni plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_energy_delta_minus
+Shape: (9,)
+CATDESC: Ni energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ni energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ni_energy_mean
+
+Variable: ni_energy_delta_plus
+Shape: (9,)
+CATDESC: Ni energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ni energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ni_energy_mean
+
+Variable: h_sys_err_minus
+Shape: (1440, 12)
+CATDESC: Minus systematic uncertainty for H
+FIELDNAM: H minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_sys_err_plus
+Shape: (1440, 12)
+CATDESC: Plus Systematic uncertainty for H
+FIELDNAM: H Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_total_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for H
+FIELDNAM: H minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_total_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for H
+FIELDNAM: H plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: he3_sys_err_minus
+Shape: (1440, 11)
+CATDESC: Minus systematic uncertainty for He3
+FIELDNAM: He3 minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_sys_err_plus
+Shape: (1440, 11)
+CATDESC: Plus systematic uncertainty for He3
+FIELDNAM: He3 Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_total_uncert_minus
+Shape: (1440, 11)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for He3
+FIELDNAM: He3 minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_total_uncert_plus
+Shape: (1440, 11)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for He3
+FIELDNAM: He3 Plus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he4_sys_err_minus
+Shape: (1440, 12)
+CATDESC: Minus systematic uncertainty for He4
+FIELDNAM: He4 minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_sys_err_plus
+Shape: (1440, 12)
+CATDESC: Plus systematic uncertainty for He4
+FIELDNAM: He4 Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_total_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for He4
+FIELDNAM: He4 minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_total_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for He4
+FIELDNAM: He4 plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he_sys_err_minus
+Shape: (1440, 11)
+CATDESC: Minus systematic uncertainty for He
+FIELDNAM: He minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_sys_err_plus
+Shape: (1440, 11)
+CATDESC: Plus systematic uncertainty for He
+FIELDNAM: He plus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_total_uncert_minus
+Shape: (1440, 11)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for He
+FIELDNAM: He Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_total_uncert_plus
+Shape: (1440, 11)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for He
+FIELDNAM: He plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: c_sys_err_minus
+Shape: (1440, 12)
+CATDESC: Minus systematic uncertainty for C
+FIELDNAM: C minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_sys_err_plus
+Shape: (1440, 12)
+CATDESC: Plus systematic uncertainty for C
+FIELDNAM: C Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_total_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for C
+FIELDNAM: C Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_total_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for C
+FIELDNAM: C plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: n_sys_err_minus
+Shape: (1440, 12)
+CATDESC: Minus systematic uncertainty for N
+FIELDNAM: N minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_sys_err_plus
+Shape: (1440, 12)
+CATDESC: Plus systematic uncertainty for N
+FIELDNAM: N Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_total_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for N
+FIELDNAM: N Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_total_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for N
+FIELDNAM: N plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: o_sys_err_minus
+Shape: (1440, 12)
+CATDESC: Minus systematic uncertainty for O
+FIELDNAM: O minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_sys_err_plus
+Shape: (1440, 12)
+CATDESC: Plus systematic uncertainty for O
+FIELDNAM: O Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_total_uncert_minus
+Shape: (1440, 12)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for O
+FIELDNAM: O Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_total_uncert_plus
+Shape: (1440, 12)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for O
+FIELDNAM: O plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: ne_sys_err_minus
+Shape: (1440, 13)
+CATDESC: Minus systematic uncertainty for Ne
+FIELDNAM: Ne minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_sys_err_plus
+Shape: (1440, 13)
+CATDESC: Plus systematic uncertainty for Ne
+FIELDNAM: Ne Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_total_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ne
+FIELDNAM: Ne minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_total_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ne
+FIELDNAM: Ne plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: na_sys_err_minus
+Shape: (1440, 8)
+CATDESC: Minus systematic uncertainty for Na
+FIELDNAM: Na minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_sys_err_plus
+Shape: (1440, 8)
+CATDESC: Plus systematic uncertainty for Na
+FIELDNAM: Na Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_total_uncert_minus
+Shape: (1440, 8)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Na
+FIELDNAM: Na minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_total_uncert_plus
+Shape: (1440, 8)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Na
+FIELDNAM: Na plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: mg_sys_err_minus
+Shape: (1440, 14)
+CATDESC: Minus systematic uncertainty for Mg
+FIELDNAM: Mg minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_sys_err_plus
+Shape: (1440, 14)
+CATDESC: Plus systematic uncertainty for Mg
+FIELDNAM: Mg Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_total_uncert_minus
+Shape: (1440, 14)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Mg
+FIELDNAM: Mg minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_total_uncert_plus
+Shape: (1440, 14)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Mg
+FIELDNAM: Mg plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: al_sys_err_minus
+Shape: (1440, 9)
+CATDESC: Minus systematic uncertainty for Al
+FIELDNAM: Al minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_sys_err_plus
+Shape: (1440, 9)
+CATDESC: Plus systematic uncertainty for Al
+FIELDNAM: Al Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_total_uncert_minus
+Shape: (1440, 9)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Al
+FIELDNAM: Al minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_total_uncert_plus
+Shape: (1440, 9)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Al
+FIELDNAM: Al plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: si_sys_err_minus
+Shape: (1440, 14)
+CATDESC: Minus systematic uncertainty for Si
+FIELDNAM: Si minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_sys_err_plus
+Shape: (1440, 14)
+CATDESC: Plus systematic uncertainty for Si
+FIELDNAM: Si Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_total_uncert_minus
+Shape: (1440, 14)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Si
+FIELDNAM: Si minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_total_uncert_plus
+Shape: (1440, 14)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Si
+FIELDNAM: Si plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: s_sys_err_minus
+Shape: (1440, 13)
+CATDESC: Minus systematic uncertainty for S
+FIELDNAM: S minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_sys_err_plus
+Shape: (1440, 13)
+CATDESC: Plus systematic uncertainty for S
+FIELDNAM: S Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_total_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for S
+FIELDNAM: S minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_total_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for S
+FIELDNAM: S plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: ar_sys_err_minus
+Shape: (1440, 13)
+CATDESC: Minus systematic uncertainty for Ar
+FIELDNAM: Ar minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_sys_err_plus
+Shape: (1440, 13)
+CATDESC: Plus systematic uncertainty for Ar
+FIELDNAM: Ar Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_total_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ar
+FIELDNAM: Ar minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_total_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ar
+FIELDNAM: Ar plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ca_sys_err_minus
+Shape: (1440, 13)
+CATDESC: Minus systematic uncertainty for Ca
+FIELDNAM: Ca minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_sys_err_plus
+Shape: (1440, 13)
+CATDESC: Plus systematic uncertainty for Ca
+FIELDNAM: Ca Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_total_uncert_minus
+Shape: (1440, 13)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ca
+FIELDNAM: Ca minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_total_uncert_plus
+Shape: (1440, 13)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ca
+FIELDNAM: Ca plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: fe_sys_err_minus
+Shape: (1440, 16)
+CATDESC: Minus systematic uncertainty for Fe
+FIELDNAM: Fe minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_sys_err_plus
+Shape: (1440, 16)
+CATDESC: Plus systematic uncertainty for Fe
+FIELDNAM: Fe Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_total_uncert_minus
+Shape: (1440, 16)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Fe
+FIELDNAM: Fe minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_total_uncert_plus
+Shape: (1440, 16)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Fe
+FIELDNAM: Fe plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: ni_sys_err_minus
+Shape: (1440, 9)
+CATDESC: Minus systematic uncertainty for Ni
+FIELDNAM: Ni minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_sys_err_plus
+Shape: (1440, 9)
+CATDESC: Plus systematic uncertainty for Ni
+FIELDNAM: Ni Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_total_uncert_minus
+Shape: (1440, 9)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ni
+FIELDNAM: Ni minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_total_uncert_plus
+Shape: (1440, 9)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ni
+FIELDNAM: Ni plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: epoch
+Shape: (1440,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155716869184000000
+
+Variable: h_energy_mean
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for H
+FIELDNAM: H Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: h_energy_delta_plus
+DELTA_MINUS_VAR: h_energy_delta_minus
+
+Variable: he3_energy_mean
+Shape: (11,)
+CATDESC: Geometric mean energy per nucleon for He3
+FIELDNAM: He3 Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he3_energy_delta_plus
+DELTA_MINUS_VAR: he3_energy_delta_minus
+
+Variable: he4_energy_mean
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for He4
+FIELDNAM: He4 Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he4_energy_delta_plus
+DELTA_MINUS_VAR: he4_energy_delta_minus
+
+Variable: he_energy_mean
+Shape: (11,)
+CATDESC: Geometric mean energy per nucleon for He
+FIELDNAM: He Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he_energy_delta_plus
+DELTA_MINUS_VAR: he_energy_delta_minus
+
+Variable: c_energy_mean
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for C
+FIELDNAM: C Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: c_energy_delta_plus
+DELTA_MINUS_VAR: c_energy_delta_minus
+
+Variable: n_energy_mean
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for N
+FIELDNAM: N Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: n_energy_delta_plus
+DELTA_MINUS_VAR: n_energy_delta_minus
+
+Variable: o_energy_mean
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for O
+FIELDNAM: O Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: o_energy_delta_plus
+DELTA_MINUS_VAR: o_energy_delta_minus
+
+Variable: ne_energy_mean
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for Ne
+FIELDNAM: Ne Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ne_energy_delta_plus
+DELTA_MINUS_VAR: ne_energy_delta_minus
+
+Variable: na_energy_mean
+Shape: (8,)
+CATDESC: Geometric mean energy per nucleon for Na
+FIELDNAM: Na Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: na_energy_delta_plus
+DELTA_MINUS_VAR: na_energy_delta_minus
+
+Variable: mg_energy_mean
+Shape: (14,)
+CATDESC: Geometric mean energy per nucleon for Mg
+FIELDNAM: Mg Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: mg_energy_delta_plus
+DELTA_MINUS_VAR: mg_energy_delta_minus
+
+Variable: al_energy_mean
+Shape: (9,)
+CATDESC: Geometric mean energy per nucleon for Al
+FIELDNAM: Al Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: al_energy_delta_plus
+DELTA_MINUS_VAR: al_energy_delta_minus
+
+Variable: si_energy_mean
+Shape: (14,)
+CATDESC: Geometric mean energy per nucleon for Si
+FIELDNAM: Si Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: si_energy_delta_plus
+DELTA_MINUS_VAR: si_energy_delta_minus
+
+Variable: s_energy_mean
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for S
+FIELDNAM: S Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: s_energy_delta_plus
+DELTA_MINUS_VAR: s_energy_delta_minus
+
+Variable: ar_energy_mean
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for Ar
+FIELDNAM: Ar Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ar_energy_delta_plus
+DELTA_MINUS_VAR: ar_energy_delta_minus
+
+Variable: ca_energy_mean
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for Ca
+FIELDNAM: Ca Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ca_energy_delta_plus
+DELTA_MINUS_VAR: ca_energy_delta_minus
+
+Variable: fe_energy_mean
+Shape: (16,)
+CATDESC: Geometric mean energy per nucleon for Fe
+FIELDNAM: Fe Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: fe_energy_delta_plus
+DELTA_MINUS_VAR: fe_energy_delta_minus
+
+Variable: ni_energy_mean
+Shape: (9,)
+CATDESC: Geometric mean energy per nucleon for Ni
+FIELDNAM: Ni Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ni_energy_delta_plus
+DELTA_MINUS_VAR: ni_energy_delta_minus
+
+Variable: h_energy_mean_label
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for H
+FIELDNAM: H Energy
+VAR_TYPE: metadata
+DEPEND_1: h_energy_mean
+
+Variable: he3_energy_mean_label
+Shape: (11,)
+CATDESC: Geometric mean energy per nucleon for He3
+FIELDNAM: He3 Energy
+VAR_TYPE: metadata
+DEPEND_1: he3_energy_mean
+
+Variable: he4_energy_mean_label
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for He4
+FIELDNAM: He4 Energy
+VAR_TYPE: metadata
+DEPEND_1: he4_energy_mean
+
+Variable: he_energy_mean_label
+Shape: (11,)
+CATDESC: Geometric mean energy per nucleon for He
+FIELDNAM: He Energy
+VAR_TYPE: metadata
+DEPEND_1: he_energy_mean
+
+Variable: c_energy_mean_label
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for C
+FIELDNAM: C Energy
+VAR_TYPE: metadata
+DEPEND_1: c_energy_mean
+
+Variable: n_energy_mean_label
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for N
+FIELDNAM: N Energy
+VAR_TYPE: metadata
+DEPEND_1: n_energy_mean
+
+Variable: o_energy_mean_label
+Shape: (12,)
+CATDESC: Geometric mean energy per nucleon for O
+FIELDNAM: O Energy
+VAR_TYPE: metadata
+DEPEND_1: o_energy_mean
+
+Variable: ne_energy_mean_label
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for Ne
+FIELDNAM: Ne Energy
+VAR_TYPE: metadata
+DEPEND_1: ne_energy_mean
+
+Variable: na_energy_mean_label
+Shape: (8,)
+CATDESC: Geometric mean energy per nucleon for Na
+FIELDNAM: Na Energy
+VAR_TYPE: metadata
+DEPEND_1: na_energy_mean
+
+Variable: mg_energy_mean_label
+Shape: (14,)
+CATDESC: Geometric mean energy per nucleon for Mg
+FIELDNAM: Mg Energy
+VAR_TYPE: metadata
+DEPEND_1: mg_energy_mean
+
+Variable: al_energy_mean_label
+Shape: (9,)
+CATDESC: Geometric mean energy per nucleon for Al
+FIELDNAM: Al Energy
+VAR_TYPE: metadata
+DEPEND_1: al_energy_mean
+
+Variable: si_energy_mean_label
+Shape: (14,)
+CATDESC: Geometric mean energy per nucleon for Si
+FIELDNAM: Si Energy
+VAR_TYPE: metadata
+DEPEND_1: si_energy_mean
+
+Variable: s_energy_mean_label
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for S
+FIELDNAM: S Energy
+VAR_TYPE: metadata
+DEPEND_1: s_energy_mean
+
+Variable: ar_energy_mean_label
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for Ar
+FIELDNAM: Ar Energy
+VAR_TYPE: metadata
+DEPEND_1: ar_energy_mean
+
+Variable: ca_energy_mean_label
+Shape: (13,)
+CATDESC: Geometric mean energy per nucleon for Ca
+FIELDNAM: Ca Energy
+VAR_TYPE: metadata
+DEPEND_1: ca_energy_mean
+
+Variable: fe_energy_mean_label
+Shape: (16,)
+CATDESC: Geometric mean energy per nucleon for Fe
+FIELDNAM: Fe Energy
+VAR_TYPE: metadata
+DEPEND_1: fe_energy_mean
+
+Variable: ni_energy_mean_label
+Shape: (9,)
+CATDESC: Geometric mean energy per nucleon for Ni
+FIELDNAM: Ni Energy
+VAR_TYPE: metadata
+DEPEND_1: ni_energy_mean
+
+======================================================================
+imap_hit_l2_summed-intensity_20260731_v001.0004.cdf
+======================================================================
+Total variables: 189
+
+Variable: dynamic_threshold_state
+Shape: (1440,)
+CATDESC: Raw dynamic threshold state per integration
+FIELDNAM: Dynamic threshold state
+VAR_TYPE: data
+UNITS:  
+FILLVAL: 255
+VALIDMIN: 0
+VALIDMAX: 3
+DEPEND_0: epoch
+
+Variable: h_summed_intensity
+Shape: (1440, 4)
+CATDESC: H Summed Omnidirectional Intensity in 4 energy bins (useful for quiet times)
+FIELDNAM: H intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+DELTA_PLUS_VAR: h_total_uncert_plus
+DELTA_MINUS_VAR: h_total_uncert_minus
+
+Variable: h_stat_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus statistical uncertainty for H
+FIELDNAM: H minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_stat_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus statistical uncertainty for H
+FIELDNAM: H plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_energy_delta_minus
+Shape: (4,)
+CATDESC: H energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: H energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: h_energy_mean
+
+Variable: h_energy_delta_plus
+Shape: (4,)
+CATDESC: H energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: H energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: h_energy_mean
+
+Variable: he3_summed_intensity
+Shape: (1440, 3)
+CATDESC: He3 Summed Omnidirectional Intensity in 3 energy bins (useful for quiet times)
+FIELDNAM: He3 intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+DELTA_PLUS_VAR: he3_total_uncert_plus
+DELTA_MINUS_VAR: he3_total_uncert_minus
+
+Variable: he3_stat_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus statistical uncertainty for He3
+FIELDNAM: He3 minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_stat_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus statistical uncertainty for He3
+FIELDNAM: He3 plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_energy_delta_minus
+Shape: (3,)
+CATDESC: He3 energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: He3 energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he3_energy_mean
+
+Variable: he3_energy_delta_plus
+Shape: (3,)
+CATDESC: He3 energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: He3 energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he3_energy_mean
+
+Variable: he4_summed_intensity
+Shape: (1440, 4)
+CATDESC: He4 Summed Omnidirectional Intensity in 4 energy bins (useful for quiet times)
+FIELDNAM: He4 intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+DELTA_PLUS_VAR: he4_total_uncert_plus
+DELTA_MINUS_VAR: he4_total_uncert_minus
+
+Variable: he4_stat_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus statistical uncertainty for He4
+FIELDNAM: He4 minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_stat_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus statistical uncertainty for He4
+FIELDNAM: He4 plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_energy_delta_minus
+Shape: (4,)
+CATDESC: He4 energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: He4 energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he4_energy_mean
+
+Variable: he4_energy_delta_plus
+Shape: (4,)
+CATDESC: He4 energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: He4 energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he4_energy_mean
+
+Variable: he_summed_intensity
+Shape: (1440, 3)
+CATDESC: He (total) Summed Omnidirectional Intensity in 3 energy bins (useful for quiet times)
+FIELDNAM: He intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+DELTA_PLUS_VAR: he_total_uncert_plus
+DELTA_MINUS_VAR: he_total_uncert_minus
+
+Variable: he_stat_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus statistical uncertainty for He
+FIELDNAM: He minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_stat_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus statistical uncertainty for He
+FIELDNAM: He plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_energy_delta_minus
+Shape: (3,)
+CATDESC: He energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: He energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he_energy_mean
+
+Variable: he_energy_delta_plus
+Shape: (3,)
+CATDESC: He energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: He energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: he_energy_mean
+
+Variable: c_summed_intensity
+Shape: (1440, 4)
+CATDESC: C Summed Omnidirectional Intensity in 4 energy bins (useful for quiet times)
+FIELDNAM: C intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+DELTA_PLUS_VAR: c_total_uncert_plus
+DELTA_MINUS_VAR: c_total_uncert_minus
+
+Variable: c_stat_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus statistical uncertainty for C
+FIELDNAM: C minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_stat_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus statistical uncertainty for C
+FIELDNAM: C plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_energy_delta_minus
+Shape: (4,)
+CATDESC: C energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: C energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: c_energy_mean
+
+Variable: c_energy_delta_plus
+Shape: (4,)
+CATDESC: C energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: C energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: c_energy_mean
+
+Variable: n_summed_intensity
+Shape: (1440, 4)
+CATDESC: N Summed Omnidirectional Intensity in 4 energy bins (useful for quiet times)
+FIELDNAM: N intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+DELTA_PLUS_VAR: n_total_uncert_plus
+DELTA_MINUS_VAR: n_total_uncert_minus
+
+Variable: n_stat_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus statistical uncertainty for N
+FIELDNAM: N minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_stat_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus statistical uncertainty for N
+FIELDNAM: N plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_energy_delta_minus
+Shape: (4,)
+CATDESC: N energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: N energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: n_energy_mean
+
+Variable: n_energy_delta_plus
+Shape: (4,)
+CATDESC: N energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: N energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: n_energy_mean
+
+Variable: o_summed_intensity
+Shape: (1440, 4)
+CATDESC: O Summed Omnidirectional Intensity in 4 energy bins (useful for quiet times)
+FIELDNAM: O intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+DELTA_PLUS_VAR: o_total_uncert_plus
+DELTA_MINUS_VAR: o_total_uncert_minus
+
+Variable: o_stat_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus statistical uncertainty for O
+FIELDNAM: O minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_stat_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus statistical uncertainty for O
+FIELDNAM: O plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_energy_delta_minus
+Shape: (4,)
+CATDESC: O energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: O energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: o_energy_mean
+
+Variable: o_energy_delta_plus
+Shape: (4,)
+CATDESC: O energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: O energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: o_energy_mean
+
+Variable: ne_summed_intensity
+Shape: (1440, 4)
+CATDESC: Ne Summed Omnidirectional Intensity in 4 energy bins (useful for quiet times)
+FIELDNAM: Ne intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+DELTA_PLUS_VAR: ne_total_uncert_plus
+DELTA_MINUS_VAR: ne_total_uncert_minus
+
+Variable: ne_stat_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus statistical uncertainty for Ne
+FIELDNAM: Ne minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_stat_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus statistical uncertainty for Ne
+FIELDNAM: Ne plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_energy_delta_minus
+Shape: (4,)
+CATDESC: Ne energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ne energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ne_energy_mean
+
+Variable: ne_energy_delta_plus
+Shape: (4,)
+CATDESC: Ne energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ne energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ne_energy_mean
+
+Variable: na_summed_intensity
+Shape: (1440, 2)
+CATDESC: Na Summed Omnidirectional Intensity in 2 energy bins (useful for quiet times)
+FIELDNAM: Na intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+DELTA_PLUS_VAR: na_total_uncert_plus
+DELTA_MINUS_VAR: na_total_uncert_minus
+
+Variable: na_stat_uncert_minus
+Shape: (1440, 2)
+CATDESC: Minus statistical uncertainty for Na
+FIELDNAM: Na minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_stat_uncert_plus
+Shape: (1440, 2)
+CATDESC: Plus statistical uncertainty for Na
+FIELDNAM: Na plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_energy_delta_minus
+Shape: (2,)
+CATDESC: Na energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Na energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: na_energy_mean
+
+Variable: na_energy_delta_plus
+Shape: (2,)
+CATDESC: Na energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Na energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: na_energy_mean
+
+Variable: mg_summed_intensity
+Shape: (1440, 4)
+CATDESC: Mg Summed Omnidirectional Intensity in 4 energy bins (useful for quiet times)
+FIELDNAM: Mg intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+DELTA_PLUS_VAR: mg_total_uncert_plus
+DELTA_MINUS_VAR: mg_total_uncert_minus
+
+Variable: mg_stat_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus statistical uncertainty for Mg
+FIELDNAM: Mg minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_stat_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus statistical uncertainty for Mg
+FIELDNAM: Mg plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_energy_delta_minus
+Shape: (4,)
+CATDESC: Mg energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Mg energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: mg_energy_mean
+
+Variable: mg_energy_delta_plus
+Shape: (4,)
+CATDESC: Mg energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Mg energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: mg_energy_mean
+
+Variable: al_summed_intensity
+Shape: (1440, 3)
+CATDESC: Al Summed Omnidirectional Intensity in 3 energy bins (useful for quiet times)
+FIELDNAM: Al intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+DELTA_PLUS_VAR: al_total_uncert_plus
+DELTA_MINUS_VAR: al_total_uncert_minus
+
+Variable: al_stat_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus statistical uncertainty for Al
+FIELDNAM: Al minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_stat_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus statistical uncertainty for Al
+FIELDNAM: Al plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_energy_delta_minus
+Shape: (3,)
+CATDESC: Al energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Al energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: al_energy_mean
+
+Variable: al_energy_delta_plus
+Shape: (3,)
+CATDESC: Al energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Al energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: al_energy_mean
+
+Variable: si_summed_intensity
+Shape: (1440, 5)
+CATDESC: Si Summed Omnidirectional Intensity in 5 energy bins (useful for quiet times)
+FIELDNAM: Si intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+DELTA_PLUS_VAR: si_total_uncert_plus
+DELTA_MINUS_VAR: si_total_uncert_minus
+
+Variable: si_stat_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus statistical uncertainty for Si
+FIELDNAM: Si minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_stat_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus statistical uncertainty for Si
+FIELDNAM: Si plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_energy_delta_minus
+Shape: (5,)
+CATDESC: Si energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Si energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: si_energy_mean
+
+Variable: si_energy_delta_plus
+Shape: (5,)
+CATDESC: Si energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Si energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: si_energy_mean
+
+Variable: s_summed_intensity
+Shape: (1440, 5)
+CATDESC: S Summed Omnidirectional Intensity in 5 energy bins (useful for quiet times)
+FIELDNAM: S intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+DELTA_PLUS_VAR: s_total_uncert_plus
+DELTA_MINUS_VAR: s_total_uncert_minus
+
+Variable: s_stat_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus statistical uncertainty for S
+FIELDNAM: S minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_stat_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus statistical uncertainty for S
+FIELDNAM: S plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_energy_delta_minus
+Shape: (5,)
+CATDESC: S energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: S energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: s_energy_mean
+
+Variable: s_energy_delta_plus
+Shape: (5,)
+CATDESC: S energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: S energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: s_energy_mean
+
+Variable: ar_summed_intensity
+Shape: (1440, 5)
+CATDESC: Ar Summed Omnidirectional Intensity in 5 energy bins (useful for quiet times)
+FIELDNAM: Ar intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+DELTA_PLUS_VAR: ar_total_uncert_plus
+DELTA_MINUS_VAR: ar_total_uncert_minus
+
+Variable: ar_stat_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus statistical uncertainty for Ar
+FIELDNAM: Ar minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_stat_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus statistical uncertainty for Ar
+FIELDNAM: Ar plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_energy_delta_minus
+Shape: (5,)
+CATDESC: Ar energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ar energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ar_energy_mean
+
+Variable: ar_energy_delta_plus
+Shape: (5,)
+CATDESC: Ar energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ar energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ar_energy_mean
+
+Variable: ca_summed_intensity
+Shape: (1440, 5)
+CATDESC: Ca Summed Omnidirectional Intensity in 5 energy bins (useful for quiet times)
+FIELDNAM: Ca intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+DELTA_PLUS_VAR: ca_total_uncert_plus
+DELTA_MINUS_VAR: ca_total_uncert_minus
+
+Variable: ca_stat_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus statistical uncertainty for Ca
+FIELDNAM: Ca minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_stat_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus statistical uncertainty for Ca
+FIELDNAM: Ca plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_energy_delta_minus
+Shape: (5,)
+CATDESC: Ca energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ca energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ca_energy_mean
+
+Variable: ca_energy_delta_plus
+Shape: (5,)
+CATDESC: Ca energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ca energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ca_energy_mean
+
+Variable: fe_summed_intensity
+Shape: (1440, 5)
+CATDESC: Fe Summed Omnidirectional Intensity in 5 energy bins (useful for quiet times)
+FIELDNAM: Fe intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+DELTA_PLUS_VAR: fe_total_uncert_plus
+DELTA_MINUS_VAR: fe_total_uncert_minus
+
+Variable: fe_stat_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus statistical uncertainty for Fe
+FIELDNAM: Fe minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_stat_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus statistical uncertainty for Fe
+FIELDNAM: Fe plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_energy_delta_minus
+Shape: (5,)
+CATDESC: Fe energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Fe energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: fe_energy_mean
+
+Variable: fe_energy_delta_plus
+Shape: (5,)
+CATDESC: Fe energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Fe energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: fe_energy_mean
+
+Variable: ni_summed_intensity
+Shape: (1440, 3)
+CATDESC: Ni Summed Omnidirectional Intensity in 3 energy bins (useful for quiet times)
+FIELDNAM: Ni intensity summed
+VAR_TYPE: data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+DELTA_PLUS_VAR: ni_total_uncert_plus
+DELTA_MINUS_VAR: ni_total_uncert_minus
+
+Variable: ni_stat_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus statistical uncertainty for Ni
+FIELDNAM: Ni minus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_stat_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus statistical uncertainty for Ni
+FIELDNAM: Ni plus statistical uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -1e+31
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_energy_delta_minus
+Shape: (3,)
+CATDESC: Ni energy per nucleon delta minus (geometric mean minus minimum bin energy per nuc.)
+FIELDNAM: Ni energy delta minus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ni_energy_mean
+
+Variable: ni_energy_delta_plus
+Shape: (3,)
+CATDESC: Ni energy per nucleon delta plus (maximum bin energy per nuc. minus geometric mean)
+FIELDNAM: Ni energy delta plus
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DEPEND_1: ni_energy_mean
+
+Variable: h_sys_err_minus
+Shape: (1440, 4)
+CATDESC: Minus systematic uncertainty for H
+FIELDNAM: H minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_sys_err_plus
+Shape: (1440, 4)
+CATDESC: Plus Systematic uncertainty for H
+FIELDNAM: H Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_total_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for H
+FIELDNAM: H minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: h_total_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for H
+FIELDNAM: H plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy_mean
+
+Variable: he3_sys_err_minus
+Shape: (1440, 3)
+CATDESC: Minus systematic uncertainty for He3
+FIELDNAM: He3 minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_sys_err_plus
+Shape: (1440, 3)
+CATDESC: Plus systematic uncertainty for He3
+FIELDNAM: He3 Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_total_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for He3
+FIELDNAM: He3 minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he3_total_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for He3
+FIELDNAM: He3 Plus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he3_energy_mean
+
+Variable: he4_sys_err_minus
+Shape: (1440, 4)
+CATDESC: Minus systematic uncertainty for He4
+FIELDNAM: He4 minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_sys_err_plus
+Shape: (1440, 4)
+CATDESC: Plus systematic uncertainty for He4
+FIELDNAM: He4 Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_total_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for He4
+FIELDNAM: He4 minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he4_total_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for He4
+FIELDNAM: He4 plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy_mean
+
+Variable: he_sys_err_minus
+Shape: (1440, 3)
+CATDESC: Minus systematic uncertainty for He
+FIELDNAM: He minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_sys_err_plus
+Shape: (1440, 3)
+CATDESC: Plus systematic uncertainty for He
+FIELDNAM: He plus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_total_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for He
+FIELDNAM: He Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: he_total_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for He
+FIELDNAM: He plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he_energy_mean
+
+Variable: c_sys_err_minus
+Shape: (1440, 4)
+CATDESC: Minus systematic uncertainty for C
+FIELDNAM: C minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_sys_err_plus
+Shape: (1440, 4)
+CATDESC: Plus systematic uncertainty for C
+FIELDNAM: C Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_total_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for C
+FIELDNAM: C Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: c_total_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for C
+FIELDNAM: C plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: c_energy_mean
+
+Variable: n_sys_err_minus
+Shape: (1440, 4)
+CATDESC: Minus systematic uncertainty for N
+FIELDNAM: N minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_sys_err_plus
+Shape: (1440, 4)
+CATDESC: Plus systematic uncertainty for N
+FIELDNAM: N Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_total_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for N
+FIELDNAM: N Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: n_total_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for N
+FIELDNAM: N plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: n_energy_mean
+
+Variable: o_sys_err_minus
+Shape: (1440, 4)
+CATDESC: Minus systematic uncertainty for O
+FIELDNAM: O minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_sys_err_plus
+Shape: (1440, 4)
+CATDESC: Plus systematic uncertainty for O
+FIELDNAM: O Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_total_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for O
+FIELDNAM: O Minus Total Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: o_total_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for O
+FIELDNAM: O plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: o_energy_mean
+
+Variable: ne_sys_err_minus
+Shape: (1440, 4)
+CATDESC: Minus systematic uncertainty for Ne
+FIELDNAM: Ne minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_sys_err_plus
+Shape: (1440, 4)
+CATDESC: Plus systematic uncertainty for Ne
+FIELDNAM: Ne Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_total_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ne
+FIELDNAM: Ne minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: ne_total_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ne
+FIELDNAM: Ne plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ne_energy_mean
+
+Variable: na_sys_err_minus
+Shape: (1440, 2)
+CATDESC: Minus systematic uncertainty for Na
+FIELDNAM: Na minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_sys_err_plus
+Shape: (1440, 2)
+CATDESC: Plus systematic uncertainty for Na
+FIELDNAM: Na Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_total_uncert_minus
+Shape: (1440, 2)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Na
+FIELDNAM: Na minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: na_total_uncert_plus
+Shape: (1440, 2)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Na
+FIELDNAM: Na plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: na_energy_mean
+
+Variable: mg_sys_err_minus
+Shape: (1440, 4)
+CATDESC: Minus systematic uncertainty for Mg
+FIELDNAM: Mg minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_sys_err_plus
+Shape: (1440, 4)
+CATDESC: Plus systematic uncertainty for Mg
+FIELDNAM: Mg Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_total_uncert_minus
+Shape: (1440, 4)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Mg
+FIELDNAM: Mg minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: mg_total_uncert_plus
+Shape: (1440, 4)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Mg
+FIELDNAM: Mg plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: mg_energy_mean
+
+Variable: al_sys_err_minus
+Shape: (1440, 3)
+CATDESC: Minus systematic uncertainty for Al
+FIELDNAM: Al minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_sys_err_plus
+Shape: (1440, 3)
+CATDESC: Plus systematic uncertainty for Al
+FIELDNAM: Al Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_total_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Al
+FIELDNAM: Al minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: al_total_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Al
+FIELDNAM: Al plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: al_energy_mean
+
+Variable: si_sys_err_minus
+Shape: (1440, 5)
+CATDESC: Minus systematic uncertainty for Si
+FIELDNAM: Si minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_sys_err_plus
+Shape: (1440, 5)
+CATDESC: Plus systematic uncertainty for Si
+FIELDNAM: Si Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_total_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Si
+FIELDNAM: Si minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: si_total_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Si
+FIELDNAM: Si plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: si_energy_mean
+
+Variable: s_sys_err_minus
+Shape: (1440, 5)
+CATDESC: Minus systematic uncertainty for S
+FIELDNAM: S minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_sys_err_plus
+Shape: (1440, 5)
+CATDESC: Plus systematic uncertainty for S
+FIELDNAM: S Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_total_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for S
+FIELDNAM: S minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: s_total_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for S
+FIELDNAM: S plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: s_energy_mean
+
+Variable: ar_sys_err_minus
+Shape: (1440, 5)
+CATDESC: Minus systematic uncertainty for Ar
+FIELDNAM: Ar minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_sys_err_plus
+Shape: (1440, 5)
+CATDESC: Plus systematic uncertainty for Ar
+FIELDNAM: Ar Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_total_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ar
+FIELDNAM: Ar minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ar_total_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ar
+FIELDNAM: Ar plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ar_energy_mean
+
+Variable: ca_sys_err_minus
+Shape: (1440, 5)
+CATDESC: Minus systematic uncertainty for Ca
+FIELDNAM: Ca minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_sys_err_plus
+Shape: (1440, 5)
+CATDESC: Plus systematic uncertainty for Ca
+FIELDNAM: Ca Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_total_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ca
+FIELDNAM: Ca minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: ca_total_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ca
+FIELDNAM: Ca plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ca_energy_mean
+
+Variable: fe_sys_err_minus
+Shape: (1440, 5)
+CATDESC: Minus systematic uncertainty for Fe
+FIELDNAM: Fe minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_sys_err_plus
+Shape: (1440, 5)
+CATDESC: Plus systematic uncertainty for Fe
+FIELDNAM: Fe Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_total_uncert_minus
+Shape: (1440, 5)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Fe
+FIELDNAM: Fe minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: fe_total_uncert_plus
+Shape: (1440, 5)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Fe
+FIELDNAM: Fe plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy_mean
+
+Variable: ni_sys_err_minus
+Shape: (1440, 3)
+CATDESC: Minus systematic uncertainty for Ni
+FIELDNAM: Ni minus systematic uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_sys_err_plus
+Shape: (1440, 3)
+CATDESC: Plus systematic uncertainty for Ni
+FIELDNAM: Ni Plus Systematic Uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_total_uncert_minus
+Shape: (1440, 3)
+CATDESC: Minus total (statistical and systematic added in quadrature) uncertainty for Ni
+FIELDNAM: Ni minus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: ni_total_uncert_plus
+Shape: (1440, 3)
+CATDESC: Plus total (statistical and systematic added in quadrature) uncertainty for Ni
+FIELDNAM: Ni plus total uncertainty
+VAR_TYPE: support_data
+UNITS: 1/(cm^2 s MeV/nuc sr)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: ni_energy_mean
+
+Variable: epoch
+Shape: (1440,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 315576066184000000
+VALIDMAX: 3155716869184000000
+
+Variable: h_energy_mean
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for H
+FIELDNAM: H Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: h_energy_delta_plus
+DELTA_MINUS_VAR: h_energy_delta_minus
+
+Variable: he3_energy_mean
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for He3
+FIELDNAM: He3 Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he3_energy_delta_plus
+DELTA_MINUS_VAR: he3_energy_delta_minus
+
+Variable: he4_energy_mean
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for He4
+FIELDNAM: He4 Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he4_energy_delta_plus
+DELTA_MINUS_VAR: he4_energy_delta_minus
+
+Variable: he_energy_mean
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for He
+FIELDNAM: He Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he_energy_delta_plus
+DELTA_MINUS_VAR: he_energy_delta_minus
+
+Variable: c_energy_mean
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for C
+FIELDNAM: C Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: c_energy_delta_plus
+DELTA_MINUS_VAR: c_energy_delta_minus
+
+Variable: n_energy_mean
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for N
+FIELDNAM: N Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: n_energy_delta_plus
+DELTA_MINUS_VAR: n_energy_delta_minus
+
+Variable: o_energy_mean
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for O
+FIELDNAM: O Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: o_energy_delta_plus
+DELTA_MINUS_VAR: o_energy_delta_minus
+
+Variable: ne_energy_mean
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for Ne
+FIELDNAM: Ne Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ne_energy_delta_plus
+DELTA_MINUS_VAR: ne_energy_delta_minus
+
+Variable: na_energy_mean
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for Na
+FIELDNAM: Na Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: na_energy_delta_plus
+DELTA_MINUS_VAR: na_energy_delta_minus
+
+Variable: mg_energy_mean
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for Mg
+FIELDNAM: Mg Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: mg_energy_delta_plus
+DELTA_MINUS_VAR: mg_energy_delta_minus
+
+Variable: al_energy_mean
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for Al
+FIELDNAM: Al Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: al_energy_delta_plus
+DELTA_MINUS_VAR: al_energy_delta_minus
+
+Variable: si_energy_mean
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Si
+FIELDNAM: Si Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: si_energy_delta_plus
+DELTA_MINUS_VAR: si_energy_delta_minus
+
+Variable: s_energy_mean
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for S
+FIELDNAM: S Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: s_energy_delta_plus
+DELTA_MINUS_VAR: s_energy_delta_minus
+
+Variable: ar_energy_mean
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Ar
+FIELDNAM: Ar Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ar_energy_delta_plus
+DELTA_MINUS_VAR: ar_energy_delta_minus
+
+Variable: ca_energy_mean
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Ca
+FIELDNAM: Ca Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ca_energy_delta_plus
+DELTA_MINUS_VAR: ca_energy_delta_minus
+
+Variable: fe_energy_mean
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Fe
+FIELDNAM: Fe Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: fe_energy_delta_plus
+DELTA_MINUS_VAR: fe_energy_delta_minus
+
+Variable: ni_energy_mean
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for Ni
+FIELDNAM: Ni Energy
+VAR_TYPE: support_data
+UNITS: MeV/nuc
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: ni_energy_delta_plus
+DELTA_MINUS_VAR: ni_energy_delta_minus
+
+Variable: h_energy_mean_label
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for H
+FIELDNAM: H Energy
+VAR_TYPE: metadata
+DEPEND_1: h_energy_mean
+
+Variable: he3_energy_mean_label
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for He3
+FIELDNAM: He3 Energy
+VAR_TYPE: metadata
+DEPEND_1: he3_energy_mean
+
+Variable: he4_energy_mean_label
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for He4
+FIELDNAM: He4 Energy
+VAR_TYPE: metadata
+DEPEND_1: he4_energy_mean
+
+Variable: he_energy_mean_label
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for He
+FIELDNAM: He Energy
+VAR_TYPE: metadata
+DEPEND_1: he_energy_mean
+
+Variable: c_energy_mean_label
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for C
+FIELDNAM: C Energy
+VAR_TYPE: metadata
+DEPEND_1: c_energy_mean
+
+Variable: n_energy_mean_label
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for N
+FIELDNAM: N Energy
+VAR_TYPE: metadata
+DEPEND_1: n_energy_mean
+
+Variable: o_energy_mean_label
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for O
+FIELDNAM: O Energy
+VAR_TYPE: metadata
+DEPEND_1: o_energy_mean
+
+Variable: ne_energy_mean_label
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for Ne
+FIELDNAM: Ne Energy
+VAR_TYPE: metadata
+DEPEND_1: ne_energy_mean
+
+Variable: na_energy_mean_label
+Shape: (2,)
+CATDESC: Geometric mean energy per nucleon for Na
+FIELDNAM: Na Energy
+VAR_TYPE: metadata
+DEPEND_1: na_energy_mean
+
+Variable: mg_energy_mean_label
+Shape: (4,)
+CATDESC: Geometric mean energy per nucleon for Mg
+FIELDNAM: Mg Energy
+VAR_TYPE: metadata
+DEPEND_1: mg_energy_mean
+
+Variable: al_energy_mean_label
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for Al
+FIELDNAM: Al Energy
+VAR_TYPE: metadata
+DEPEND_1: al_energy_mean
+
+Variable: si_energy_mean_label
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Si
+FIELDNAM: Si Energy
+VAR_TYPE: metadata
+DEPEND_1: si_energy_mean
+
+Variable: s_energy_mean_label
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for S
+FIELDNAM: S Energy
+VAR_TYPE: metadata
+DEPEND_1: s_energy_mean
+
+Variable: ar_energy_mean_label
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Ar
+FIELDNAM: Ar Energy
+VAR_TYPE: metadata
+DEPEND_1: ar_energy_mean
+
+Variable: ca_energy_mean_label
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Ca
+FIELDNAM: Ca Energy
+VAR_TYPE: metadata
+DEPEND_1: ca_energy_mean
+
+Variable: fe_energy_mean_label
+Shape: (5,)
+CATDESC: Geometric mean energy per nucleon for Fe
+FIELDNAM: Fe Energy
+VAR_TYPE: metadata
+DEPEND_1: fe_energy_mean
+
+Variable: ni_energy_mean_label
+Shape: (3,)
+CATDESC: Geometric mean energy per nucleon for Ni
+FIELDNAM: Ni Energy
+VAR_TYPE: metadata
+DEPEND_1: ni_energy_mean
+
+======================================================================
+imap_hit_l3_macropixel_20260731_v001.0005.cdf
+======================================================================
+Total variables: 65
+
+Variable: epoch
+Shape: (144,)
+CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+FIELDNAM: Epoch
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: -315575942816000000
+VALIDMAX: 3155630469184000000
+DELTA_PLUS_VAR: epoch_delta
+DELTA_MINUS_VAR: epoch_delta
+
+Variable: epoch_delta
+Shape: (144,)
+CATDESC: Epoch delta
+FIELDNAM: Epoch Delta
+VAR_TYPE: support_data
+UNITS: ns
+FILLVAL: -9223372036854775808
+VALIDMIN: 0
+VALIDMAX: 86000000000000
+DEPEND_0: epoch
+
+Variable: pitch_angle
+Shape: (8,)
+CATDESC: Pitch angle bin
+FIELDNAM: Pitch Angle
+VAR_TYPE: support_data
+UNITS: degrees
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 180.0
+DELTA_PLUS_VAR: pitch_angle_delta
+DELTA_MINUS_VAR: pitch_angle_delta
+
+Variable: pitch_angle_delta
+Shape: (8,)
+CATDESC: Pitch angle bin delta
+FIELDNAM: Pitch Angle Delta
+VAR_TYPE: support_data
+UNITS: degrees
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 180.0
+
+Variable: gyrophase
+Shape: (15,)
+CATDESC: Gyrophase
+FIELDNAM: Gyrophase
+VAR_TYPE: support_data
+UNITS: degrees
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 360.0
+DELTA_PLUS_VAR: gyrophase_delta
+DELTA_MINUS_VAR: gyrophase_delta
+
+Variable: gyrophase_delta
+Shape: (15,)
+CATDESC: Gyrophase delta
+FIELDNAM: Gyrophase Delta
+VAR_TYPE: support_data
+UNITS: degrees
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 360.0
+
+Variable: h_macropixel_intensity
+Shape: (144, 3, 8, 15)
+CATDESC: H intensity by energy, pitch angle, and gyrophase
+FIELDNAM: H Intensity
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+DELTA_PLUS_VAR: h_macropixel_intensity_delta_plus
+DELTA_MINUS_VAR: h_macropixel_intensity_delta_minus
+
+Variable: h_macropixel_intensity_delta_plus
+Shape: (144, 3, 8, 15)
+CATDESC: Plus uncertainty for H by energy, pitch angle, and gyrophase
+FIELDNAM: H Plus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: h_macropixel_intensity_delta_minus
+Shape: (144, 3, 8, 15)
+CATDESC: Minus uncertainty for H by energy, pitch angle, and gyrophase
+FIELDNAM: H Minus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: h_macropixel_intensity_pa
+Shape: (144, 3, 8)
+CATDESC: H intensity by energy and pitch angle
+FIELDNAM: H Intensity PA
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy
+DEPEND_2: pitch_angle
+DELTA_PLUS_VAR: h_macropixel_intensity_pa_delta_plus
+DELTA_MINUS_VAR: h_macropixel_intensity_pa_delta_minus
+
+Variable: h_macropixel_intensity_pa_delta_plus
+Shape: (144, 3, 8)
+CATDESC: Plus uncertainty for H by energy and pitch angle
+FIELDNAM: H Plus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy
+DEPEND_2: pitch_angle
+
+Variable: h_macropixel_intensity_pa_delta_minus
+Shape: (144, 3, 8)
+CATDESC: Minus uncertainty for H by energy and pitch angle
+FIELDNAM: H Minus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: h_energy
+DEPEND_2: pitch_angle
+
+Variable: h_energy
+Shape: (3,)
+CATDESC: Energy bins for H by energy, pitch angle, and gyrophase
+FIELDNAM: H Energy
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: h_energy_delta_plus
+DELTA_MINUS_VAR: h_energy_delta_minus
+
+Variable: h_energy_delta_plus
+Shape: (3,)
+CATDESC: H energy bin delta plus
+FIELDNAM: H Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: h_energy_delta_minus
+Shape: (3,)
+CATDESC: H energy bin delta minus
+FIELDNAM: H Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: he4_macropixel_intensity
+Shape: (144, 2, 8, 15)
+CATDESC: He4 intensity by energy, pitch angle, and gyrophase
+FIELDNAM: He4 Intensity
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+DELTA_PLUS_VAR: he4_macropixel_intensity_delta_plus
+DELTA_MINUS_VAR: he4_macropixel_intensity_delta_minus
+
+Variable: he4_macropixel_intensity_delta_plus
+Shape: (144, 2, 8, 15)
+CATDESC: Plus uncertainty for He4 by energy, pitch angle, and gyrophase
+FIELDNAM: He4 Plus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: he4_macropixel_intensity_delta_minus
+Shape: (144, 2, 8, 15)
+CATDESC: Minus uncertainty for He4 by energy, pitch angle, and gyrophase
+FIELDNAM: He4 Minus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: he4_macropixel_intensity_pa
+Shape: (144, 2, 8)
+CATDESC: He4 intensity by energy and pitch angle
+FIELDNAM: He4 Intensity PA
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy
+DEPEND_2: pitch_angle
+DELTA_PLUS_VAR: he4_macropixel_intensity_pa_delta_plus
+DELTA_MINUS_VAR: he4_macropixel_intensity_pa_delta_minus
+
+Variable: he4_macropixel_intensity_pa_delta_plus
+Shape: (144, 2, 8)
+CATDESC: Plus uncertainty for He4 by energy and pitch angle
+FIELDNAM: He4 Plus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy
+DEPEND_2: pitch_angle
+
+Variable: he4_macropixel_intensity_pa_delta_minus
+Shape: (144, 2, 8)
+CATDESC: Minus uncertainty for He4 by energy and pitch angle
+FIELDNAM: He4 Minus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: he4_energy
+DEPEND_2: pitch_angle
+
+Variable: he4_energy
+Shape: (2,)
+CATDESC: Energy bins for He4 by energy, pitch angle, and gyrophase
+FIELDNAM: He4 Energy
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: he4_energy_delta_plus
+DELTA_MINUS_VAR: he4_energy_delta_minus
+
+Variable: he4_energy_delta_plus
+Shape: (2,)
+CATDESC: He4 energy bin delta plus
+FIELDNAM: He4 Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: he4_energy_delta_minus
+Shape: (2,)
+CATDESC: He4 energy bin delta minus
+FIELDNAM: He4 Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: cno_macropixel_intensity
+Shape: (144, 2, 8, 15)
+CATDESC: CNO intensity by energy, pitch angle, and gyrophase
+FIELDNAM: CNO Intensity
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+DELTA_PLUS_VAR: cno_macropixel_intensity_delta_plus
+DELTA_MINUS_VAR: cno_macropixel_intensity_delta_minus
+
+Variable: cno_macropixel_intensity_delta_plus
+Shape: (144, 2, 8, 15)
+CATDESC: Plus uncertainty for CNO by energy, pitch angle, and gyrophase
+FIELDNAM: CNO Plus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: cno_macropixel_intensity_delta_minus
+Shape: (144, 2, 8, 15)
+CATDESC: Minus uncertainty for CNO by energy, pitch angle, and gyrophase
+FIELDNAM: CNO Minus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: cno_macropixel_intensity_pa
+Shape: (144, 2, 8)
+CATDESC: CNO intensity by energy and pitch angle
+FIELDNAM: CNO Intensity PA
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy
+DEPEND_2: pitch_angle
+DELTA_PLUS_VAR: cno_macropixel_intensity_pa_delta_plus
+DELTA_MINUS_VAR: cno_macropixel_intensity_pa_delta_minus
+
+Variable: cno_macropixel_intensity_pa_delta_plus
+Shape: (144, 2, 8)
+CATDESC: Plus uncertainty for CNO by energy and pitch angle
+FIELDNAM: CNO Plus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy
+DEPEND_2: pitch_angle
+
+Variable: cno_macropixel_intensity_pa_delta_minus
+Shape: (144, 2, 8)
+CATDESC: Minus uncertainty for CNO by energy and pitch angle
+FIELDNAM: CNO Minus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: cno_energy
+DEPEND_2: pitch_angle
+
+Variable: cno_energy
+Shape: (2,)
+CATDESC: Energy bins for CNO by energy, pitch angle, and gyrophase
+FIELDNAM: CNO Energy
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: cno_energy_delta_plus
+DELTA_MINUS_VAR: cno_energy_delta_minus
+
+Variable: cno_energy_delta_plus
+Shape: (2,)
+CATDESC: CNO energy bin delta plus
+FIELDNAM: CNO Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: cno_energy_delta_minus
+Shape: (2,)
+CATDESC: CNO energy bin delta minus
+FIELDNAM: CNO Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: nemgsi_macropixel_intensity
+Shape: (144, 2, 8, 15)
+CATDESC: NeMgSi intensity by energy, pitch angle, and gyrophase
+FIELDNAM: NeMgSi Intensity
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+DELTA_PLUS_VAR: nemgsi_macropixel_intensity_delta_plus
+DELTA_MINUS_VAR: nemgsi_macropixel_intensity_delta_minus
+
+Variable: nemgsi_macropixel_intensity_delta_plus
+Shape: (144, 2, 8, 15)
+CATDESC: Plus uncertainty for NeMgSi by energy, pitch angle, and gyrophase
+FIELDNAM: NeMgSi Plus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: nemgsi_macropixel_intensity_delta_minus
+Shape: (144, 2, 8, 15)
+CATDESC: Minus uncertainty for NeMgSi by energy, pitch angle, and gyrophase
+FIELDNAM: NeMgSi Minus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: nemgsi_macropixel_intensity_pa
+Shape: (144, 2, 8)
+CATDESC: NeMgSi intensity by energy and pitch angle
+FIELDNAM: NeMgSi Intensity PA
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy
+DEPEND_2: pitch_angle
+DELTA_PLUS_VAR: nemgsi_macropixel_intensity_pa_delta_plus
+DELTA_MINUS_VAR: nemgsi_macropixel_intensity_pa_delta_minus
+
+Variable: nemgsi_macropixel_intensity_pa_delta_plus
+Shape: (144, 2, 8)
+CATDESC: Plus uncertainty for NeMgSi energy and by pitch angle
+FIELDNAM: NeMgSi Plus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy
+DEPEND_2: pitch_angle
+
+Variable: nemgsi_macropixel_intensity_pa_delta_minus
+Shape: (144, 2, 8)
+CATDESC: Minus uncertainty for NeMgSi by energy and pitch angle
+FIELDNAM: NeMgSi Minus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: nemgsi_energy
+DEPEND_2: pitch_angle
+
+Variable: nemgsi_energy
+Shape: (2,)
+CATDESC: Energy bins for NeMgSi by energy, pitch angle and gyrophase
+FIELDNAM: NeMgSi Energy
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: nemgsi_energy_delta_plus
+DELTA_MINUS_VAR: nemgsi_energy_delta_minus
+
+Variable: nemgsi_energy_delta_plus
+Shape: (2,)
+CATDESC: NeMgSi energy bin delta plus
+FIELDNAM: NeMgSi Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: nemgsi_energy_delta_minus
+Shape: (2,)
+CATDESC: NeMgSi energy bin delta minus
+FIELDNAM: NeMgSi Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: fe_macropixel_intensity
+Shape: (144, 1, 8, 15)
+CATDESC: Fe intensity by energy, pitch angle, and gyrophase
+FIELDNAM: Fe Intensity
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+DELTA_PLUS_VAR: fe_macropixel_intensity_delta_plus
+DELTA_MINUS_VAR: fe_macropixel_intensity_delta_minus
+
+Variable: fe_macropixel_intensity_delta_plus
+Shape: (144, 1, 8, 15)
+CATDESC: Plus uncertainty for Fe by energy, pitch angle, and gyrophase
+FIELDNAM: Fe Plus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: fe_macropixel_intensity_delta_minus
+Shape: (144, 1, 8, 15)
+CATDESC: Minus uncertainty for Fe by energy, pitch angle, and gyrophase
+FIELDNAM: Fe Minus Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy
+DEPEND_2: pitch_angle
+DEPEND_3: gyrophase
+
+Variable: fe_macropixel_intensity_pa
+Shape: (144, 1, 8)
+CATDESC: Fe intensity by energy and pitch angle
+FIELDNAM: Fe Intensity PA
+VAR_TYPE: data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy
+DEPEND_2: pitch_angle
+DELTA_PLUS_VAR: fe_macropixel_intensity_pa_delta_plus
+DELTA_MINUS_VAR: fe_macropixel_intensity_pa_delta_minus
+
+Variable: fe_macropixel_intensity_pa_delta_plus
+Shape: (144, 1, 8)
+CATDESC: Plus uncertainty for Fe by energy and pitch angle
+FIELDNAM: Fe Plus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy
+DEPEND_2: pitch_angle
+
+Variable: fe_macropixel_intensity_pa_delta_minus
+Shape: (144, 1, 8)
+CATDESC: Minus uncertainty for Fe by energy and pitch angle
+FIELDNAM: Fe Minus PA Uncertainty
+VAR_TYPE: support_data
+UNITS: #/(cm^2-s-sr-MeV/nuc)
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 10000000000.0
+DEPEND_0: epoch
+DEPEND_1: fe_energy
+DEPEND_2: pitch_angle
+
+Variable: fe_energy
+Shape: (1,)
+CATDESC: Energy bins for Fe by energy, pitch angle, and gyrophase
+FIELDNAM: Fe Energy
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+DELTA_PLUS_VAR: fe_energy_delta_plus
+DELTA_MINUS_VAR: fe_energy_delta_minus
+
+Variable: fe_energy_delta_plus
+Shape: (1,)
+CATDESC: Fe energy bin delta plus
+FIELDNAM: Fe Energy Delta Plus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: fe_energy_delta_minus
+Shape: (1,)
+CATDESC: Fe energy bin delta minus
+FIELDNAM: Fe Energy Delta Minus
+VAR_TYPE: support_data
+UNITS: MeV
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 1000.0
+
+Variable: measurement_pitch_angle
+Shape: (144, 15, 8)
+CATDESC: Measured input pitch angle before rebinning
+FIELDNAM: Measurement Pitch Angle
+VAR_TYPE: support_data
+UNITS: degrees
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 180.0
+DEPEND_0: epoch
+DEPEND_1: azimuth
+DEPEND_2: zenith
+
+Variable: measurement_gyrophase
+Shape: (144, 15, 8)
+CATDESC: Measured input gyrophase before rebinning
+FIELDNAM: Measurement Gyrophase
+VAR_TYPE: support_data
+UNITS: degrees
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 360.0
+DEPEND_0: epoch
+DEPEND_1: azimuth
+DEPEND_2: zenith
+
+Variable: pitch_angle_label
+Shape: (8,)
+CATDESC: Label for pitch angle
+FIELDNAM: Pitch Angle Label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: gyrophase_label
+Shape: (15,)
+CATDESC: Label for gyrophase
+FIELDNAM: Gyrophase Label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: h_energy_label
+Shape: (3,)
+CATDESC: Label for H energy
+FIELDNAM: H Energy Label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: he4_energy_label
+Shape: (2,)
+CATDESC: Label for He4 energy
+FIELDNAM: He4 Energy Label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: cno_energy_label
+Shape: (2,)
+CATDESC: Label for CNO energy
+FIELDNAM: CNO Energy Label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: nemgsi_energy_label
+Shape: (2,)
+CATDESC: Label for NeMgSi energy
+FIELDNAM: NeMgSi Energy Label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: fe_energy_label
+Shape: (1,)
+CATDESC: Label for Fe energy
+FIELDNAM: Fe Energy Label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: azimuth
+Shape: (15,)
+CATDESC: Azimuth
+FIELDNAM: Azimuth
+VAR_TYPE: support_data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 360.0
+
+Variable: zenith
+Shape: (8,)
+CATDESC: Zenith
+FIELDNAM: Zenith
+VAR_TYPE: support_data
+UNITS:  
+FILLVAL: -9.999999848243207e+30
+VALIDMIN: 0.0
+VALIDMAX: 180.0
+
+Variable: azimuth_label
+Shape: (15,)
+CATDESC: Label for azimuth
+FIELDNAM: Azimuth label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: zenith_label
+Shape: (8,)
+CATDESC: Label for zenith
+FIELDNAM: Zenith label
+VAR_TYPE: metadata
+FILLVAL:  
+
+Variable: hit_flags
+Shape: (144,)
+CATDESC: Quality flags for HIT L3 macropixel (caution required if nonzero)
+FIELDNAM: Quality Flags for HIT L3 macropixel
+VAR_TYPE: data
+UNITS: 0: okay; nonzero: caution
+FILLVAL: 65535
+VALIDMIN: 0
+VALIDMAX: 65534
+DEPEND_0: epoch
+VAR_NOTES: Each bit corresponds to a specific potential concern. See release notes for details. Bit 2: preliminary MAG L1D used for magnetic field direction instead of the nominal MAG L2 product. Other bits are reserved.
+
+HIT inventory complete.

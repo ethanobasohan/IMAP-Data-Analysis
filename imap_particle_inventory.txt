@@ -1,0 +1,2442 @@
+
+================================================================================
+FILE: imap_swapi_l2_sci_20260731_v001.0001.cdf
+================================================================================
+Total variables: 21
+
+Variable: esa_lvl5
+  Data type: CDF_UINT2
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: ESA LVL5 ID.
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 65535
+  VALIDMIN: 0
+  VALIDMAX: 65535
+
+Variable: fpga_rev
+  Data type: CDF_UINT1
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Revision number of the FPGA.
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 255
+
+Variable: fpga_type
+  Data type: CDF_UINT1
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Type number of the FPGA.
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 255
+
+Variable: lut_choice
+  Data type: CDF_UINT1
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Which LUT is in use.
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 255
+
+Variable: plan_id
+  Data type: CDF_UINT1
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Plan ID.
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 255
+
+Variable: sci_start_time
+  Data type: CDF_CHAR
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Start time of sweep in UTC
+  UNITS: 
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 
+  VALIDMIN: 
+  VALIDMAX: 
+
+Variable: sweep_table
+  Data type: CDF_UINT1
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Sweep table ID.
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 255
+
+Variable: swp_l1a_flags
+  Data type: CDF_UINT2
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Bitwise science and housekeeping quality flags. See VAR_NOTES for bit definitions.
+  UNITS:  
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: 65535
+  VALIDMIN: 0
+  VALIDMAX: 32767
+  VAR_NOTES: Flags are stored as a 15-bit bitmask with VALIDMAX=32767 when bits 0-14 are all set. The implemented flags are: bit 0 (value 1) INF, bit 1 (value 2) NEG, bit 2 (value 4) SWP_PCEM_COMP, bit 3 (value 8) SWP_SCEM_COMP, bit 4 (value 16) SWP_COIN_COMP, bit 5 (value 32) OVR_T_ST, bit 6 (value 64) UND_T_ST, bit 7 (value 128) PCEM_CNT_ST, bit 8 (value 256) SCEM_CNT_ST, bit 9 (value 512) PCEM_V_ST, bit 10 (value 1024) PCEM_I_ST, bit 11 (value 2048) PCEM_INT_ST, bit 12 (value 4096) SCEM_V_ST, bit 13 (value 8192) SCEM_I_ST, and bit 14 (value 16384) SCEM_INT_ST.
+
+
+Variable: esa_energy
+  Data type: CDF_DOUBLE
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: ESA energy in eV/q corresponding to each step id for each sweep
+  UNITS: eV / q
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 21000.0
+
+Variable: swp_pcem_rate
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Primary Channel Electron Multiplier (CEM) Rates
+  UNITS: counts/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_scem_rate
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Secondary Channel Electron Multiplier (CEM) Rates
+  UNITS: counts/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_coin_rate
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Coincidence Rates
+  UNITS: counts/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_pcem_rate_stat_uncert_plus
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Upper statistical uncertainty in primary Channel Electron Multiplier (CEM) rate
+  UNITS: counts/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_pcem_rate_stat_uncert_minus
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Lower statistical uncertainty in primary Channel Electron Multiplier (CEM) rate
+  UNITS: counts/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_scem_rate_stat_uncert_plus
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Upper statistical uncertainty in secondary Channel Electron Multiplier (CEM) rate
+  UNITS: counts/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_scem_rate_stat_uncert_minus
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Lower statistical uncertainty in secondary Channel Electron Multiplier (CEM) rate
+  UNITS: counts/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_coin_rate_stat_uncert_plus
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Upper statistical uncertainty in coincidence rate
+  UNITS: counts/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: swp_coin_rate_stat_uncert_minus
+  Data type: CDF_FLOAT
+  Dimensions: [72]
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Lower statistical uncertainty in coincidence rate
+  UNITS: counts/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 451965.53125
+
+Variable: epoch
+  Data type: CDF_TIME_TT2000
+  Dimensions: []
+  Record varying: True
+  Last record index: 7199
+  CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+  UNITS: ns
+  VAR_TYPE: support_data
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 315576066184000000
+  VALIDMAX: 3155716869184000000
+
+Variable: esa_step
+  Data type: CDF_INT8
+  Dimensions: [72]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy step id in lookup table; corresponding energy in eV/q is provided by esa_energy
+  UNITS:  
+  VAR_TYPE: support_data
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 71
+
+Variable: esa_step_label
+  Data type: CDF_CHAR
+  Dimensions: [72]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy step id in lookup table; corresponding energy in eV/q is provided by esa_energy
+  VAR_TYPE: metadata
+  DEPEND_1: esa_step
+
+================================================================================
+FILE: imap_swapi_l3a_alpha-sw_20260731_v002.0010.cdf
+================================================================================
+Total variables: 18
+
+Variable: epoch
+  Data type: CDF_TIME_TT2000
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Center-of-window time, number of nanoseconds since J2000 with leap seconds included
+  UNITS: ns
+  VAR_TYPE: support_data
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 315576066184000000
+  VALIDMAX: 3155630469184000000
+
+Variable: alpha_sw_speed
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Magnitude of the bulk velocity vector of the solar wind alpha-particle population (spacecraft frame)
+  UNITS: km/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: alpha_sw_speed_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: 1-sigma standard error
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: alpha_sw_speed_sun
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Magnitude of the bulk velocity vector of the solar wind alpha-particle population (Sun frame)
+  UNITS: km/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: alpha_sw_speed_sun_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: 1-sigma standard error
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: epoch_delta
+  Data type: CDF_INT8
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Half-width of the time interval represented by each record
+  UNITS: ns
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 0
+  VALIDMAX: 86000000000000
+
+Variable: alpha_sw_density
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Number density of the solar wind alpha-particle population
+  UNITS: #/cm^3
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+
+Variable: alpha_sw_density_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: 1-sigma standard error
+  UNITS: #/cm^3
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+
+Variable: alpha_sw_temperature
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Scalar temperature of the solar wind alpha-particle population
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 28000000.0
+
+Variable: alpha_sw_temperature_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: 1-sigma standard error
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 28000000.0
+
+Variable: alpha_sw_velocity_rtn_sun
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Solar wind alpha-particle bulk velocity vector in RTN coordinates (Sun frame)
+  UNITS: km/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -10000.0
+  VALIDMAX: 10000.0
+
+Variable: alpha_sw_velocity_rtn
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Solar wind alpha-particle bulk velocity vector in RTN coordinates (spacecraft frame)
+  UNITS: km/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -10000.0
+  VALIDMAX: 10000.0
+
+Variable: alpha_sw_velocity_rtn_covariance
+  Data type: CDF_REAL4
+  Dimensions: [3, 3]
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Covariance matrix in RTN coordinates (frame-independent), with standard errors given by the square root of the diagonal
+  UNITS: km^2/s^2
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -100000000.0
+  VALIDMAX: 100000000.0
+
+Variable: alpha_sw_velocity_rtn_uncert
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1439
+  CATDESC: 1-sigma standard error
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: swp_flags
+  Data type: CDF_UINT2
+  Dimensions: []
+  Record varying: True
+  Last record index: 1439
+  CATDESC: Quality flags for SWAPI L3a (caution required if nonzero)
+  UNITS: 0: okay; nonzero: caution
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: 65535
+  VALIDMIN: 0
+  VALIDMAX: 65534
+  VAR_NOTES: Each bit corresponds to a specific potential concern. See release notes for details. Bit 2: Bad fit: fitting resulted in invalid values or large residuals. Bit 3: Fit error: fit failed to complete. Bit 4: preliminary MAG L1D was used for acquiring the magnetic field direction instead of the nominal MAG L2 product. Bit 15: indicates predictive ephemeris was used instead of reconstructed ephemeris. All other bits are reserved.
+
+Variable: velocity_rtn_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for Radial-Tangential-Normal (RTN) velocity components
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: alpha_sw_velocity_rtn_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for Radial-Tangential-Normal (RTN) velocity components
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: alpha_sw_velocity_rtn_sun_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for Radial-Tangential-Normal (RTN) velocity components
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+================================================================================
+FILE: imap_swapi_l3a_pui-he_20260731_v001.0006.cdf
+================================================================================
+Total variables: 11
+
+Variable: epoch
+  Data type: CDF_TIME_TT2000
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Center-of-window time, number of nanoseconds since J2000 with leap seconds included
+  UNITS: ns
+  VAR_TYPE: support_data
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 315576066184000000
+  VALIDMAX: 3155630469184000000
+
+Variable: epoch_delta
+  Data type: CDF_INT8
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Half-width of the time interval represented by each record
+  UNITS: ns
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 0
+  VALIDMAX: 86000000000000
+
+Variable: pui_ionization_rate
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Pickup ion ionization rate
+  UNITS: 1/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0
+
+Variable: pui_ionization_rate_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: 1-sigma standard error
+  UNITS: 1/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0
+
+Variable: pui_cutoff_speed
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Pickup ion cutoff speed in the solar wind frame
+  UNITS: km/s
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: pui_cutoff_speed_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: 1-sigma standard error
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: pui_density
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Pickup ion number density
+  UNITS: #/cm^3
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0
+
+Variable: pui_density_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: 1-sigma standard error
+  UNITS: #/cm^3
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0
+
+Variable: pui_temperature
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Pickup ion temperature
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 50000000.0
+
+Variable: pui_temperature_uncert
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: 1-sigma standard error
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 50000000.0
+
+Variable: swp_flags
+  Data type: CDF_UINT2
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Quality flags for SWAPI L3a (caution required if nonzero)
+  UNITS: 0: okay; nonzero: caution
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: 65535
+  VALIDMIN: 0
+  VALIDMAX: 65534
+  VAR_NOTES: Each bit corresponds to a specific potential concern. See release notes for details. Bit 2: Bad fit: fitting resulted in invalid values or large residuals. Bit 3: Fit error: fit failed to complete. Bit 4: preliminary MAG L1D was used for acquiring the magnetic field direction instead of the nominal MAG L2 product. Bit 15: indicates predictive ephemeris was used instead of reconstructed ephemeris. All other bits are reserved.
+
+================================================================================
+FILE: imap_swapi_l3b_combined_20260731_v001.0004.cdf
+================================================================================
+Total variables: 8
+
+Variable: epoch
+  Data type: CDF_TIME_TT2000
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+  UNITS: ns
+  VAR_TYPE: support_data
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 315576066184000000
+  VALIDMAX: 3155630469184000000
+
+Variable: epoch_delta
+  Data type: CDF_INT8
+  Dimensions: []
+  Record varying: True
+  Last record index: 143
+  CATDESC: Epoch delta
+  UNITS: ns
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 0
+  VALIDMAX: 600000000000
+
+Variable: combined_energy
+  Data type: CDF_REAL4
+  Dimensions: [62]
+  Record varying: True
+  Last record index: 143
+  CATDESC: Combined solar wind energy
+  UNITS: eV/q
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 21500.0
+
+Variable: combined_energy_stat_uncert_minus
+  Data type: CDF_REAL4
+  Dimensions: [62]
+  Record varying: True
+  Last record index: 143
+  CATDESC: Combined solar wind energy uncertainty minus
+  UNITS: eV/q
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 2000.0
+
+Variable: combined_energy_stat_uncert_plus
+  Data type: CDF_REAL4
+  Dimensions: [62]
+  Record varying: True
+  Last record index: 143
+  CATDESC: Combined solar wind energy uncertainty plus
+  UNITS: eV/q
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 2000.0
+
+Variable: combined_energy_label
+  Data type: CDF_CHAR
+  Dimensions: [62]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for combined energy
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: combined_differential_flux
+  Data type: CDF_REAL4
+  Dimensions: [62]
+  Record varying: True
+  Last record index: 143
+  CATDESC: Combined differential flux
+  UNITS: #/(cm^2-s-sr-eV/q)
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: combined_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 99999997952.0
+
+Variable: combined_differential_flux_stat_uncert
+  Data type: CDF_REAL4
+  Dimensions: [62]
+  Record varying: True
+  Last record index: 143
+  CATDESC: Combined differential flux uncertainty
+  UNITS: #/(cm^2-s-sr-eV/q)
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: combined_energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100000000.0
+
+================================================================================
+FILE: imap_swe_l2_sci_20260731_v002.0002.cdf
+================================================================================
+Total variables: 23
+
+Variable: phase_space_density_spin_sector
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30, 7]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Phase space density organized by ESA step and spin sector and CEM
+  UNITS: s^3 / cm^6
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  DEPEND_2: spin_sector
+  DEPEND_3: cem_id
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 1e-15
+
+Variable: flux_spin_sector
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30, 7]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Number flux organized by ESA step and spin sector and CEM
+  UNITS: 1 / (eV * cm^2 * s * ster)
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  DEPEND_2: spin_sector
+  DEPEND_3: cem_id
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 1000000000.0
+
+Variable: acquisition_time
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Acquisition time organized by ESA step and spin sector
+  UNITS: sec
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  DEPEND_2: spin_sector
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 9.223372036854776e+18
+  VAR_NOTES: This stores the acquisition times of each measurement. This time is calculated by combining ACQ_START_COARSE, ACQ_START_FINE, acquisition duration and settle duration. It is center time of each science measurement (each energy and angle step).
+
+
+Variable: acq_duration
+  Data type: CDF_UINT4
+  Dimensions: [24, 30]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Acquisition duration
+  UNITS: microseconds
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  DEPEND_2: spin_sector
+  FILLVAL: 4294967295
+  VALIDMIN: 0
+  VALIDMAX: 4290000000
+
+Variable: data_quality
+  Data type: CDF_UINT1
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: In-flight calibration quality flags. Bit 2 (LAST_CAL_INTERVAL): set if any acquisition time in this cycle was extrapolated using the last two entries in the calibration table.
+
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 255
+  VAR_NOTES: There is 1 flag currently in use. Stored as a bitwise flag. Bit 2 (LAST_CAL_INTERVAL, value 4): counter values were extrapolated using the last two calibration table entries. All other bits are reserved.
+
+
+Variable: inst_az_spin_sector
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Spin angle in despun spacecraft coordinates organized by ESA step and spin sector
+  UNITS: Degree
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  DEPEND_2: spin_sector
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 359.99
+
+Variable: flux
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30, 7]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Number flux organized by energy (eV), spin angle, CEM angle
+  UNITS: 1 / (eV * cm^2 * s * ster)
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: inst_az
+  DEPEND_3: inst_el
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 1000000000.0
+
+Variable: phase_space_density
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30, 7]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Phase space density organized by energy (eV), spin angle, CEM angle
+  UNITS: s^3 / cm^6
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: inst_az
+  DEPEND_3: inst_el
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 1e-15
+
+Variable: psd_stat_uncert
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30, 7]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Phase space density statistical uncertainty
+  UNITS: s^3 / cm^6
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  DEPEND_2: spin_sector
+  DEPEND_3: cem_id
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 1.7976931348623157e+308
+
+Variable: flux_stat_uncert
+  Data type: CDF_DOUBLE
+  Dimensions: [24, 30, 7]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Flux statistical uncertainty
+  UNITS: 1 / (eV * cm^2 * s * ster)
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: esa_step
+  DEPEND_2: spin_sector
+  DEPEND_3: cem_id
+  FILLVAL: -1e+31
+  VALIDMIN: 0.0
+  VALIDMAX: 1.7976931348623157e+308
+
+Variable: epoch
+  Data type: CDF_TIME_TT2000
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Time, number of nanoseconds since J2000 with leap seconds included
+  UNITS: ns
+  VAR_TYPE: support_data
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 315576066184000000
+  VALIDMAX: 3155716869184000000
+
+Variable: esa_step
+  Data type: CDF_INT8
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy step id in lookup table
+  UNITS:  
+  VAR_TYPE: support_data
+  FILLVAL: -9223370000000000000
+  VALIDMIN: 0
+  VALIDMAX: 23
+
+Variable: esa_step_label
+  Data type: CDF_CHAR
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy step id in lookup table
+  VAR_TYPE: metadata
+  DEPEND_1: esa_step
+
+Variable: spin_sector
+  Data type: CDF_INT8
+  Dimensions: [30]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Spin sector. 30 measurements nominally
+  UNITS:  
+  VAR_TYPE: support_data
+  FILLVAL: -9223370000000000000
+  VALIDMIN: 0
+  VALIDMAX: 29
+
+Variable: spin_sector_label
+  Data type: CDF_CHAR
+  Dimensions: [30]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Spin sector. 30 measurements nominally
+  VAR_TYPE: metadata
+  DEPEND_1: spin_sector
+
+Variable: cem_id
+  Data type: CDF_INT1
+  Dimensions: [7]
+  Record varying: False
+  Last record index: 0
+  CATDESC: CEM detector number
+  UNITS:  
+  VAR_TYPE: support_data
+  FILLVAL: 0
+  VALIDMIN: 0
+  VALIDMAX: 6
+
+Variable: cem_id_label
+  Data type: CDF_CHAR
+  Dimensions: [7]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Data rates of each CEM detector
+  VAR_TYPE: metadata
+  DEPEND_1: cem_id
+
+Variable: energy
+  Data type: CDF_DOUBLE
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy of the particle in eV
+  UNITS: eV
+  VAR_TYPE: support_data
+  FILLVAL: -9.22337e+18
+  VALIDMIN: 0.0
+  VALIDMAX: 6000.0
+
+Variable: inst_az
+  Data type: CDF_FLOAT
+  Dimensions: [30]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Spin angle in despun spacecraft coordinates. Angle resolution is 12 degree, with bin centers 6 - 354 degree (30 bins)
+  UNITS: Degree
+  VAR_TYPE: support_data
+  FILLVAL: -9.22336983783152e+18
+  VALIDMIN: 0.0
+  VALIDMAX: 359.9989929199219
+  VAR_NOTES: Spin angle bin centers in despun spacecraft coordinates.
+
+
+Variable: inst_el
+  Data type: CDF_INT8
+  Dimensions: [7]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Polar angle of each CEM detector relative to spin axis. Angle resolution is 21 degree, with bin centers -63 - 63 degree (7 bins)
+  UNITS: Degree
+  VAR_TYPE: support_data
+  FILLVAL: -9223370000000000000
+  VALIDMIN: -65
+  VALIDMAX: 65
+
+Variable: energy_label
+  Data type: CDF_CHAR
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy of the particle in eV
+  VAR_TYPE: metadata
+  DEPEND_1: energy
+
+Variable: inst_az_label
+  Data type: CDF_CHAR
+  Dimensions: [30]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Spin angle bins in despun spacecraft coordinates
+  VAR_TYPE: metadata
+  DEPEND_1: inst_az
+
+Variable: inst_el_label
+  Data type: CDF_CHAR
+  Dimensions: [7]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Polar angle of each CEM detector relative to spin axis
+  VAR_TYPE: metadata
+  DEPEND_1: inst_el
+
+================================================================================
+FILE: imap_swe_l3_sci_20260731_v002.0010.cdf
+================================================================================
+Total variables: 103
+
+Variable: epoch
+  Data type: CDF_TIME_TT2000
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Time since J2000
+  UNITS: ns
+  VAR_TYPE: support_data
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 315576066184000000
+  VALIDMAX: 3155630469184000000
+
+Variable: epoch_delta
+  Data type: CDF_INT8
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Time bin half-width in nanoseconds
+  UNITS: ns
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9223372036854775808
+  VALIDMIN: 0
+  VALIDMAX: 600000000000
+
+Variable: energy
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Bin center energy
+  UNITS: eV
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 1.0
+  VALIDMAX: 10000.0
+
+Variable: energy_delta_plus
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy bin half-width to max energy
+  UNITS: eV
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: energy_delta_minus
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Energy bin half-width to min energy
+  UNITS: eV
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000.0
+
+Variable: pitch_angle
+  Data type: CDF_REAL4
+  Dimensions: [20]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Pitch angle
+  UNITS: degrees
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 180.0
+
+Variable: pitch_angle_delta
+  Data type: CDF_REAL4
+  Dimensions: [20]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Pitch angle bin half-width
+  UNITS: degrees
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 180.0
+
+Variable: gyrophase
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Gyrophase
+  UNITS: degrees
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 360.0
+
+Variable: gyrophase_delta
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Gyrophase bin half-width
+  UNITS: degrees
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 360.0
+
+Variable: phase_space_density_by_pitch_angle
+  Data type: CDF_REAL4
+  Dimensions: [24, 20]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Phase space density by pitch angle
+  UNITS: s^3/cm^6
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: pitch_angle
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0000000036274937e-15
+
+Variable: phase_space_density_by_pitch_angle_and_gyrophase
+  Data type: CDF_REAL4
+  Dimensions: [24, 20, 24]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Phase space density by pitch angle and gyrophase
+  UNITS: s^3/cm^6
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: pitch_angle
+  DEPEND_3: gyrophase
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0000000036274937e-15
+  VAR_NOTES: Sparsely sampled: there are more pitch/gyro angle bins than actual measurement directions.
+
+Variable: phase_space_density_1d
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Electron phase space density (1d)
+  UNITS: s^3/cm^6
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0000000036274937e-15
+
+Variable: phase_space_density_inward
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Electron phase space density (inward)
+  UNITS: s^3/cm^6
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0000000036274937e-15
+  VAR_NOTES: Inward/outward are each integrated over half the pitch angle distribution (0-90 or 90-180 degree pitch angle), with outward being the larger and inward the smaller of these two.
+
+Variable: phase_space_density_outward
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Electron phase space density (outward)
+  UNITS: s^3/cm^6
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 1.0000000036274937e-15
+  VAR_NOTES: Inward/outward are each integrated over half the pitch angle distribution (0-90 or 90-180 degree pitch angle), with outward being the larger and inward the smaller of these two.
+
+Variable: intensity_by_pitch_angle
+  Data type: CDF_REAL4
+  Dimensions: [24, 20]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Intensity by pitch angle
+  UNITS: #/(cm^2-s-sr-eV)
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: pitch_angle
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+
+Variable: intensity_by_pitch_angle_and_gyrophase
+  Data type: CDF_REAL4
+  Dimensions: [24, 20, 24]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Intensity by pitch angle and gyrophase
+  UNITS: #/(cm^2-s-sr-eV)
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: pitch_angle
+  DEPEND_3: gyrophase
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+  VAR_NOTES: Sparsely sampled: there are more pitch/gyro angle bins than actual measurement directions.
+
+Variable: intensity_uncertainty_by_pitch_angle
+  Data type: CDF_REAL4
+  Dimensions: [24, 20]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Uncertainty of intensity by pitch angle
+  UNITS: #/(cm^2-s-sr-eV)
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: pitch_angle
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+
+Variable: intensity_uncertainty_by_pitch_angle_and_gyrophase
+  Data type: CDF_REAL4
+  Dimensions: [24, 20, 24]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Uncertainty of intensity by pitch angle and gyrophase
+  UNITS: #/(cm^2-s-sr-eV)
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: pitch_angle
+  DEPEND_3: gyrophase
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+
+Variable: spacecraft_potential
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: IMAP spacecraft potential calculated at SWE
+  UNITS: V
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+
+Variable: core_halo_breakpoint
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: SW electron core/halo breakpoint
+  UNITS: eV
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 15.0
+  VALIDMAX: 200.0
+
+Variable: core_fit_num_points
+  Data type: CDF_INT4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Number of energies used on core fit
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -2147483648
+  VALIDMIN: 0
+  VALIDMAX: 100
+
+Variable: core_chisq
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Chi square error for core moment fitting
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+
+Variable: halo_chisq
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Chi square error for halo moment fitting
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+
+Variable: core_density_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Density of core electrons found through Maxwellian fitting
+  UNITS: #/cm^3
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 500.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit
+
+Variable: halo_density_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Density of halo electrons found through Maxwellian fitting
+  UNITS: #/cm^3
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit
+
+Variable: core_t_parallel_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core t_parallel fit
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit
+
+Variable: halo_t_parallel_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo t_parallel fit
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit
+
+Variable: core_t_perpendicular_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core t_perpendicular fit
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit
+
+Variable: halo_t_perpendicular_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo t_perpendicular fit
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit
+
+Variable: core_temperature_phi_rtn_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core temperature fit, rotated to RTN coordinates, phi
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: halo_temperature_phi_rtn_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo temperature fit, rotated to RTN coordinates, phi
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: core_temperature_theta_rtn_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core temperature fit, rotated to RTN coordinates, theta
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. In RTN coordinates, theta is the angle relative to the N axis.
+
+Variable: halo_temperature_theta_rtn_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo temperature fit, rotated to RTN coordinates, theta
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. In RTN coordinates, theta is the angle relative to the N axis.
+
+Variable: core_speed_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core speed fit
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 5000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: halo_speed_fit
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo speed fit
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 50000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: core_velocity_vector_rtn_fit
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core velocity vector RTN fit
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -5000.0
+  VALIDMAX: 5000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: halo_velocity_vector_rtn_fit
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo velocity vector RTN fit
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -50000.0
+  VALIDMAX: 50000.0
+  VAR_NOTES: Analytically calculated from Bi-Maxellian fit. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: core_density_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Density of core electrons found through numerical integration
+  UNITS: #/cm^3
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 500.0
+  VAR_NOTES: Numerically integrated
+
+Variable: halo_density_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo density integrated
+  UNITS: #/cm^3
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: total_density_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total density integrated
+  UNITS: #/cm^3
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: core_speed_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core speed integrated
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 5000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: halo_speed_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo speed integrated
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 50000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: total_speed_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total speed integrated
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 5000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: core_velocity_vector_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core velocity vector RTN integrated
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -5000.0
+  VALIDMAX: 5000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: halo_velocity_vector_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo velocity vector RTN integrated
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -50000.0
+  VALIDMAX: 50000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: total_velocity_vector_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: [3]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total velocity vector RTN integrated
+  UNITS: km/s
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -5000.0
+  VALIDMAX: 5000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. Recommend using SWAPI ion measurements for solar wind speed/velocity.
+
+Variable: core_heat_flux_magnitude_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core heat flux magnitude integrated
+  UNITS: uW / m^2
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: core_heat_flux_theta_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core heat flux theta integrated
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, theta is the angle relative to the N axis.
+
+Variable: core_heat_flux_phi_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core heat flux phi integrated
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: halo_heat_flux_magnitude_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo heat flux magnitude integrated
+  UNITS: uW / m^2
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: halo_heat_flux_theta_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo heat flux integrated, rotated to RTN coordinates, theta
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, theta is the angle relative to the N axis.
+
+Variable: halo_heat_flux_phi_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo heat flux integrated, rotated to RTN coordinates, phi
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: total_heat_flux_magnitude_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total heat flux magnitude integrated
+  UNITS: uW / m^2
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 100.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: total_heat_flux_theta_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total heat flux integrated, rotated to RTN coordinates, theta
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, theta is the angle relative to the N axis.
+
+Variable: total_heat_flux_phi_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total heat flux integrated, rotated to RTN coordinates, phi
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: core_t_parallel_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core t_parallel integrated
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: core_t_perpendicular_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Average of two perpendicular core temperature eigenvalues
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: core_t_ratio_perpendicular_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Ratio of perpendicular core temperature eigenvalues
+  UNITS:  
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: halo_t_parallel_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo t_parallel integrated
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: halo_t_perpendicular_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Average of two perpendicular halo temperature eigenvalues
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: halo_t_ratio_perpendicular_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Ratio of two perpendicular halo temperature eigenvalues
+  UNITS:  
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: total_t_parallel_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total t_parallel integrated
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: total_t_perpendicular_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Average of perpendicular total temperature eigenvalues
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: total_t_ratio_perpendicular_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Ratio of perpendicular total temperature eigenvalues
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: core_temperature_theta_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core temperature theta RTN integrated
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: core_temperature_phi_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core temperature integrated, rotated to RTN coordinates, phi
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: halo_temperature_theta_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo temperature integrated, rotated to RTN coordinates, theta
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, theta is the angle relative to the N axis.
+
+Variable: halo_temperature_phi_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo temperature integrated, rotated to RTN coordinates, phi
+  UNITS: degrees
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: total_temperature_theta_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total temperature integrated, rotated to RTN coordinates, theta
+  UNITS: degrees
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -90.0
+  VALIDMAX: 90.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, theta is the angle relative to the N axis.
+
+Variable: total_temperature_phi_rtn_integrated
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total temperature integrated, rotated to RTN coordinates, phi
+  UNITS: degrees
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -180.0
+  VALIDMAX: 180.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In RTN coordinates, phi is the angle in the R-T plane.
+
+Variable: core_temperature_parallel_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core temperature parallel to mag
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: core_temperature_perpendicular_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Average of two core temperature eigenvalues perpendicular to mag
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: core_temperature_ratio_perpendicular_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Ratio of core two temperature eigenvalues perpendicular to mag
+  UNITS:  
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: halo_temperature_parallel_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo temperature parallel to mag
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: halo_temperature_perpendicular_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo temperature perpendicular to mag
+  UNITS: K
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: halo_temperature_ratio_perpendicular_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Ratio of two halo temperatures perpendicular to mag
+  UNITS:  
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: total_temperature_parallel_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total temperature parallel to mag
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: total_temperature_perpendicular_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total temperature perpendicular to mag
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: total_temperature_ratio_perpendicular_to_mag
+  Data type: CDF_REAL4
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Ratio of total two temperature eigenvalues perpendicular to mag
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 10.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution, rotated to the measured magnetic field direction
+
+Variable: core_temperature_tensor_integrated
+  Data type: CDF_REAL4
+  Dimensions: [6]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Core temperature tensor integrated
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: tensor_id
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -10000000.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: halo_temperature_tensor_integrated
+  Data type: CDF_REAL4
+  Dimensions: [6]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Halo temperature tensor integrated
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: tensor_id
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -10000000.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: total_temperature_tensor_integrated
+  Data type: CDF_REAL4
+  Dimensions: [6]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Total temperature tensor integrated
+  UNITS: K
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: tensor_id
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -10000000.0
+  VALIDMAX: 10000000.0
+  VAR_NOTES: Calculated by integration over the measured phase space distribution
+
+Variable: swe_flags
+  Data type: CDF_UINT2
+  Dimensions: []
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Quality flags for SWE L3 (caution required if nonzero)
+  UNITS: 0: okay; nonzero: caution
+  VAR_TYPE: data
+  DEPEND_0: epoch
+  FILLVAL: 65535
+  VALIDMIN: 0
+  VALIDMAX: 65534
+  VAR_NOTES: Each bit corresponds to a specific potential concern. See release notes for details. Bit 2: first 4 points of the PSD 1D Rebinned are linear in log PSD - log energy space; spacecraft_potential is set to 2.5 V Bit 3: breakpoint finding algortithm fell back to a spline method, which failed Bit 4: fit to resolve the photo-core breakpoint fell back to spline method Bit 5: fit to resolve the core-halo breakpoint fell back to spline method Bit 6: Unimplemented. Reserved to indicate any of IMAP Ultra deflectors are turned off. (Nominal is when IMAP Ultra deflectors are turned on) Bit 7: any temperature product yielded a value found to be an extreme statistical outlier, similar to a spike removal routine. Bit 8: preliminary MAG L1D was used for acquiring the magnetic field direction instead of the nominal MAG L2 product. Bit 9: solar wind vector is unresolved, but measured speed is used from SWAPI L3A Bit 10: any density or temperature moment is negative (unphysical) Bit 11: any PSD value is unphysically large (>1e-19). Bit 12: passthrough of LAST_CAL_INTERVAL from L2 Quality Flags: calibration was extrapolated using the last two entries in the calibration table. Bit 15: indicates predictive ephemeris was used instead of reconstructed ephemeris.
+
+Variable: raw_1d_psd_rebinned
+  Data type: CDF_REAL4
+  Dimensions: [24]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Raw 1D PSD from rebinned data
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 9.999999682655225e-21
+
+Variable: raw_psd_by_theta_rebinned
+  Data type: CDF_REAL4
+  Dimensions: [24, 7]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Raw PSD by polar angle theta from rebinned data
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: inst_el
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 9.999999682655225e-21
+
+Variable: raw_psd_by_phi_rebinned
+  Data type: CDF_REAL4
+  Dimensions: [24, 30]
+  Record varying: True
+  Last record index: 1402
+  CATDESC: Raw PSD by spin angle phi from rebinned data
+  UNITS:  
+  VAR_TYPE: support_data
+  DEPEND_0: epoch
+  DEPEND_1: energy
+  DEPEND_2: inst_az
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 9.999999682655225e-21
+
+Variable: inst_az
+  Data type: CDF_REAL4
+  Dimensions: [30]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Spin angle in instrument frame. Angle resolution is 12 degree nominally
+  UNITS: degrees
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: 0.0
+  VALIDMAX: 359.9989929199219
+  VAR_NOTES: Bin CENTERS  - Assuming 0.5 sec measurements and a spin starting at Angle=0, these are the angles at the middle of each measurement bin.
+
+
+Variable: inst_el
+  Data type: CDF_REAL4
+  Dimensions: [7]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Angle of each CEM detector
+  UNITS: degrees
+  VAR_TYPE: support_data
+  FILLVAL: -9.999999848243207e+30
+  VALIDMIN: -65.0
+  VALIDMAX: 65.0
+
+Variable: energy_label
+  Data type: CDF_CHAR
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for energy bins
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: pitch_angle_label
+  Data type: CDF_CHAR
+  Dimensions: [20]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for pitch angle bins
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: gyrophase_label
+  Data type: CDF_CHAR
+  Dimensions: [24]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for gyrophase bins
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: rtn_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for RTN
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: core_velocity_vector_rtn_fit_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for RTN
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: halo_velocity_vector_rtn_fit_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for RTN
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: core_velocity_vector_rtn_integrated_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for RTN
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: halo_velocity_vector_rtn_integrated_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for RTN
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: total_velocity_vector_rtn_integrated_label
+  Data type: CDF_CHAR
+  Dimensions: [3]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for RTN
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: core_temperature_tensor_integrated_label
+  Data type: CDF_CHAR
+  Dimensions: [6]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for temperature tensor
+  VAR_TYPE: metadata
+  FILLVAL:  
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In despun pointing set (DPS) coordinates.
+
+Variable: halo_temperature_tensor_integrated_label
+  Data type: CDF_CHAR
+  Dimensions: [6]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for temperature tensor
+  VAR_TYPE: metadata
+  FILLVAL:  
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In despun pointing set (DPS) coordinates.
+
+Variable: total_temperature_tensor_integrated_label
+  Data type: CDF_CHAR
+  Dimensions: [6]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for temperature tensor
+  VAR_TYPE: metadata
+  FILLVAL:  
+  VAR_NOTES: Calculated by integration over the measured phase space distribution. In despun pointing set (DPS) coordinates.
+
+Variable: inst_az_label
+  Data type: CDF_CHAR
+  Dimensions: [30]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for instrument azimuth
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: inst_el_label
+  Data type: CDF_CHAR
+  Dimensions: [7]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Label for instrument elevation
+  VAR_TYPE: metadata
+  FILLVAL:  
+
+Variable: tensor_id
+  Data type: CDF_UINT1
+  Dimensions: [6]
+  Record varying: False
+  Last record index: 0
+  CATDESC: Tensor id
+  UNITS:  
+  VAR_TYPE: support_data
+  FILLVAL: 255
+  VALIDMIN: 0
+  VALIDMAX: 255
